@@ -1,0 +1,912 @@
+year,state_name,state_iso_code,state_lgd_code,sub_series,metric,value,source_uuid,as_of_release
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,Total | in_position,8330,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,Total | required,10755,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,PHCs - Urban | shortfall,50,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,CHCs | in_position,330,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,CHCs | sl__no_,4,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,Sub Centres | in_position,6598,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,Sub Centres | required,8812,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,PHCs - Rural | sl__no_,2,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,PHCs - Urban | sl__no_,3,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,PHCs - Urban | required,175,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,CHCs | shortfall,23,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,PHCs - Rural | in_position,1277,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,Sub Centres | sl__no_,1,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,PHCs - Urban | in_position,125,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,Sub Centres | shortfall,2214,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,PHCs - Rural | required,1415,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,Total | shortfall,2425,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,CHCs | required,353,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2024,India,IN-ALL,0,health_dynamics_operational_facilities,PHCs - Rural | shortfall,138,1054d487-aef2-4dc3-93c4-307357931c49,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,189,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,149,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,47,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_chc_manpower_rural,specialists_required,10,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,1079,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,18,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_chc_manpower_rural,specialists_required,5,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,51,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,81,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,453,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,389,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,93,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_chc_manpower_rural,specialists_required,8,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,1911,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,389,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,29,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,163,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_chc_manpower_rural,specialists_required,59,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,221,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,2502,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,428,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,140,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,227,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,1599,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_chc_manpower_rural,specialists_required,18,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_chc_manpower_rural,specialists_required,15,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,82,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,9,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,29,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,16,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,330,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,2389,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_chc_manpower_rural,specialists_required,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,307,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,72,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_chc_manpower_rural,specialists_required,10,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,27,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,1300,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,219,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,171,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,329,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_chc_manpower_rural,specialists_required,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,61,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,121,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,36,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,43854,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_chc_manpower_rural,specialists_required,661,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,8207,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,2448,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,7776,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,281,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_chc_manpower_rural,specialists_required,114,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,1165,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,167,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,120,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_chc_manpower_rural,specialists_required,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,114,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,1632,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,283,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,181,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,232,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,1451,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,13,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,256,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,2837,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,195,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,467,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_chc_manpower_rural,specialists_required,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,530,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_chc_manpower_rural,specialists_required,53,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,1862,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,256,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,98,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,303,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,7,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,37,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,195,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_chc_manpower_rural,specialists_required,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,32,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,43,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,407,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,50,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,21,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_chc_manpower_rural,specialists_required,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,15,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,37,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_chc_manpower_rural,specialists_required,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,5,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_chc_manpower_rural,specialists_required,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,21,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,51,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,223,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_chc_manpower_rural,specialists_required,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,550,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,599,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,2096,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,70,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,304,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,326,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_chc_manpower_rural,specialists_required,8,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,167,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,1282,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,486,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,819,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,356,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_chc_manpower_rural,specialists_required,44,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,5186,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_chc_manpower_rural,specialists_required,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,33,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,5,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,8,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,557,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,3384,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_chc_manpower_rural,specialists_required,68,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,220,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,411,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,24,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,257,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,24,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,23,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_chc_manpower_rural,specialists_required,8,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_chc_manpower_rural,specialists_required,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,169,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,33,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,36,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_chc_manpower_rural,specialists_shortfall,211,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_chc_manpower_rural,specialists_in_position,68,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_chc_manpower_rural,specialists_vacant,47,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_chc_manpower_rural,specialists_required,3,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_chc_manpower_rural,specialists_sanctioned,17,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_rural_facilities,phcs_rural,139,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_rural_facilities,chcs_rural,42,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_rural_facilities,sub_centres_rural,547,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_rural_facilities,phcs_rural,57,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_rural_facilities,sub_centres_rural,5,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_rural_facilities,phcs_rural,172,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_rural_facilities,chcs_rural,29,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_rural_facilities,sub_centres_rural,90,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_rural_facilities,sub_centres_rural,268,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_rural_facilities,phcs_rural,269,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_rural_facilities,chcs_rural,32,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_rural_facilities,chcs_rural,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_rural_facilities,phcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_rural_facilities,sub_centres_rural,43,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_rural_facilities,sub_centres_rural,52,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_rural_facilities,chcs_rural,3,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_rural_facilities,phcs_rural,167,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_rural_facilities,sub_centres_rural,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_rural_facilities,chcs_rural,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_rural_facilities,phcs_rural,3,cbhi_nhp_2023.pdf,2026-12-21
+2023,Delhi,IN-DL,7,cbhi_nhp_2023_rural_facilities,sub_centres_rural,545,cbhi_nhp_2023.pdf,2026-12-21
+2023,Delhi,IN-DL,7,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Delhi,IN-DL,7,cbhi_nhp_2023_rural_facilities,phcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_rural_facilities,phcs_rural,6,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_rural_facilities,sub_centres_rural,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_rural_facilities,phcs_rural,344,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_rural_facilities,chcs_rural,17,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_rural_facilities,sub_centres_rural,330,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_rural_facilities,chcs_rural,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_rural_facilities,phcs_rural,129,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_rural_facilities,sub_centres_rural,103,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_rural_facilities,sub_centres_rural,17,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_rural_facilities,chcs_rural,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_rural_facilities,phcs_rural,93,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_rural_facilities,sub_centres_rural,6118,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_rural_facilities,phcs_rural,5480,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_rural_facilities,chcs_rural,584,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_rural_facilities,phcs_rural,56,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_rural_facilities,chcs_rural,23,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_rural_facilities,sub_centres_rural,82,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_rural_facilities,sub_centres_rural,70,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_rural_facilities,chcs_rural,7,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_rural_facilities,phcs_rural,171,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_rural_facilities,sub_centres_rural,383,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_rural_facilities,phcs_rural,182,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_rural_facilities,chcs_rural,30,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_rural_facilities,phcs_rural,211,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_rural_facilities,sub_centres_rural,164,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_rural_facilities,chcs_rural,19,cbhi_nhp_2023.pdf,2026-12-21
+2023,Ladakh,IN-LA,37,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Ladakh,IN-LA,37,cbhi_nhp_2023_rural_facilities,sub_centres_rural,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Ladakh,IN-LA,37,cbhi_nhp_2023_rural_facilities,phcs_rural,7,cbhi_nhp_2023.pdf,2026-12-21
+2023,Lakshadweep,IN-LD,31,cbhi_nhp_2023_rural_facilities,phcs_rural,3,cbhi_nhp_2023.pdf,2026-12-21
+2023,Lakshadweep,IN-LD,31,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Lakshadweep,IN-LD,31,cbhi_nhp_2023_rural_facilities,sub_centres_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_rural_facilities,phcs_rural,332,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_rural_facilities,chcs_rural,24,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_rural_facilities,sub_centres_rural,306,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_rural_facilities,chcs_rural,142,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_rural_facilities,phcs_rural,256,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_rural_facilities,sub_centres_rural,686,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_rural_facilities,sub_centres_rural,21,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_rural_facilities,chcs_rural,9,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_rural_facilities,phcs_rural,8,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_rural_facilities,sub_centres_rural,25,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_rural_facilities,phcs_rural,28,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_rural_facilities,phcs_rural,9,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_rural_facilities,sub_centres_rural,9,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_rural_facilities,sub_centres_rural,7,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_rural_facilities,phcs_rural,23,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_rural_facilities,phcs_rural,377,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_rural_facilities,chcs_rural,7,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_rural_facilities,sub_centres_rural,105,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_rural_facilities,phcs_rural,3,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_rural_facilities,chcs_rural,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_rural_facilities,sub_centres_rural,15,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_rural_facilities,chcs_rural,10,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_rural_facilities,phcs_rural,150,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_rural_facilities,sub_centres_rural,100,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_rural_facilities,chcs_rural,69,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_rural_facilities,sub_centres_rural,276,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_rural_facilities,phcs_rural,616,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_rural_facilities,sub_centres_rural,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_rural_facilities,phcs_rural,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_rural_facilities,sub_centres_rural,464,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_rural_facilities,chcs_rural,15,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_rural_facilities,phcs_rural,385,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_rural_facilities,chcs_rural,54,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_rural_facilities,sub_centres_rural,256,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_rural_facilities,phcs_rural,28,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_rural_facilities,chcs_rural,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_rural_facilities,phcs_rural,21,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_rural_facilities,sub_centres_rural,9,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_rural_facilities,chcs_rural,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_rural_facilities,sub_centres_rural,594,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_rural_facilities,phcs_rural,829,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_rural_facilities,chcs_rural,28,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_rural_facilities,phcs_rural,52,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_rural_facilities,sub_centres_rural,76,cbhi_nhp_2023.pdf,2026-12-21
+2023,West Bengal,IN-WB,19,cbhi_nhp_2023_rural_facilities,chcs_rural,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,West Bengal,IN-WB,19,cbhi_nhp_2023_rural_facilities,phcs_rural,348,cbhi_nhp_2023.pdf,2026-12-21
+2023,West Bengal,IN-WB,19,cbhi_nhp_2023_rural_facilities,sub_centres_rural,456,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,51,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_sc_phc_chc_infra,dhs,17,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,11480,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_sc_phc_chc_infra,chcs,181,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_sc_phc_chc_infra,phcs,1689,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_sc_phc_chc_infra,chcs,57,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_sc_phc_chc_infra,dhs,19,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,367,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_sc_phc_chc_infra,phcs,131,cbhi_nhp_2023.pdf,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_sc_phc_chc_infra,dhs,25,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,14,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_sc_phc_chc_infra,chcs,201,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,4701,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_sc_phc_chc_infra,phcs,1010,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,10399,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_sc_phc_chc_infra,chcs,301,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_sc_phc_chc_infra,dhs,36,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,45,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_sc_phc_chc_infra,phcs,1760,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_sc_phc_chc_infra,phcs,43,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_sc_phc_chc_infra,dhs,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_sc_phc_chc_infra,chcs,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,5494,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_sc_phc_chc_infra,phcs,822,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_sc_phc_chc_infra,chcs,170,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_sc_phc_chc_infra,dhs,27,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,97,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_sc_phc_chc_infra,phcs,14,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_sc_phc_chc_infra,dhs,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_sc_phc_chc_infra,chcs,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Delhi,IN-DL,7,cbhi_nhp_2023_sc_phc_chc_infra,chcs,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Delhi,IN-DL,7,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,14,cbhi_nhp_2023.pdf,2026-12-21
+2023,Delhi,IN-DL,7,cbhi_nhp_2023_sc_phc_chc_infra,dhs,40,cbhi_nhp_2023.pdf,2026-12-21
+2023,Delhi,IN-DL,7,cbhi_nhp_2023_sc_phc_chc_infra,phcs,550,cbhi_nhp_2023.pdf,2026-12-21
+2023,Delhi,IN-DL,7,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,10,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_sc_phc_chc_infra,dhs,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,219,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_sc_phc_chc_infra,chcs,6,cbhi_nhp_2023.pdf,2026-12-21
+2023,Goa,IN-GA,30,cbhi_nhp_2023_sc_phc_chc_infra,phcs,28,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_sc_phc_chc_infra,chcs,361,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,9132,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_sc_phc_chc_infra,phcs,1804,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,54,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_sc_phc_chc_infra,dhs,20,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,2653,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_sc_phc_chc_infra,phcs,497,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_sc_phc_chc_infra,dhs,22,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_sc_phc_chc_infra,chcs,131,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,24,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,2115,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_sc_phc_chc_infra,chcs,97,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_sc_phc_chc_infra,dhs,9,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,84,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_sc_phc_chc_infra,phcs,570,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,161829,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_sc_phc_chc_infra,chcs,6064,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_sc_phc_chc_infra,dhs,767,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_sc_phc_chc_infra,phcs,31053,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,1275,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,2471,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_sc_phc_chc_infra,chcs,79,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_sc_phc_chc_infra,dhs,15,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_sc_phc_chc_infra,phcs,973,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,3848,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_sc_phc_chc_infra,dhs,21,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_sc_phc_chc_infra,phcs,361,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,13,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_sc_phc_chc_infra,chcs,178,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_sc_phc_chc_infra,phcs,2521,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,9272,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_sc_phc_chc_infra,dhs,16,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,147,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_sc_phc_chc_infra,chcs,212,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_sc_phc_chc_infra,phcs,944,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,87,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,5412,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_sc_phc_chc_infra,dhs,48,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_sc_phc_chc_infra,chcs,230,cbhi_nhp_2023.pdf,2026-12-21
+2023,Ladakh,IN-LA,37,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Ladakh,IN-LA,37,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,288,cbhi_nhp_2023.pdf,2026-12-21
+2023,Ladakh,IN-LA,37,cbhi_nhp_2023_sc_phc_chc_infra,dhs,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Ladakh,IN-LA,37,cbhi_nhp_2023_sc_phc_chc_infra,chcs,7,cbhi_nhp_2023.pdf,2026-12-21
+2023,Ladakh,IN-LA,37,cbhi_nhp_2023_sc_phc_chc_infra,phcs,33,cbhi_nhp_2023.pdf,2026-12-21
+2023,Lakshadweep,IN-LD,31,cbhi_nhp_2023_sc_phc_chc_infra,chcs,3,cbhi_nhp_2023.pdf,2026-12-21
+2023,Lakshadweep,IN-LD,31,cbhi_nhp_2023_sc_phc_chc_infra,dhs,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Lakshadweep,IN-LD,31,cbhi_nhp_2023_sc_phc_chc_infra,phcs,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Lakshadweep,IN-LD,31,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Lakshadweep,IN-LD,31,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,9,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_sc_phc_chc_infra,phcs,1572,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_sc_phc_chc_infra,dhs,52,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,10287,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,119,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_sc_phc_chc_infra,chcs,356,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_sc_phc_chc_infra,chcs,398,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,10673,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,93,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_sc_phc_chc_infra,phcs,2539,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_sc_phc_chc_infra,dhs,23,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_sc_phc_chc_infra,phcs,95,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_sc_phc_chc_infra,dhs,7,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_sc_phc_chc_infra,chcs,17,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,416,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_sc_phc_chc_infra,chcs,28,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,459,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_sc_phc_chc_infra,dhs,11,cbhi_nhp_2023.pdf,2026-12-21
+2023,Meghalaya,IN-ML,17,cbhi_nhp_2023_sc_phc_chc_infra,phcs,147,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_sc_phc_chc_infra,chcs,9,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,373,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_sc_phc_chc_infra,dhs,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Mizoram,IN-MZ,15,cbhi_nhp_2023_sc_phc_chc_infra,phcs,66,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_sc_phc_chc_infra,dhs,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,452,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_sc_phc_chc_infra,phcs,136,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_sc_phc_chc_infra,chcs,23,cbhi_nhp_2023.pdf,2026-12-21
+2023,Nagaland,IN-NL,13,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,6688,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_sc_phc_chc_infra,dhs,32,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_sc_phc_chc_infra,phcs,1393,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,33,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_sc_phc_chc_infra,chcs,384,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_sc_phc_chc_infra,chcs,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,81,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_sc_phc_chc_infra,phcs,39,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_sc_phc_chc_infra,dhs,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,41,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_sc_phc_chc_infra,phcs,522,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,2951,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_sc_phc_chc_infra,dhs,23,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_sc_phc_chc_infra,chcs,160,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,22,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_sc_phc_chc_infra,chcs,685,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,13589,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_sc_phc_chc_infra,phcs,2409,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_sc_phc_chc_infra,dhs,30,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,153,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_sc_phc_chc_infra,dhs,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_sc_phc_chc_infra,phcs,26,cbhi_nhp_2023.pdf,2026-12-21
+2023,Sikkim,IN-SK,11,cbhi_nhp_2023_sc_phc_chc_infra,chcs,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,8713,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_sc_phc_chc_infra,chcs,400,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_sc_phc_chc_infra,phcs,1886,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,282,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_sc_phc_chc_infra,dhs,20,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,41,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_sc_phc_chc_infra,dhs,5,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,4910,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_sc_phc_chc_infra,phcs,834,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_sc_phc_chc_infra,chcs,82,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,1000,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_sc_phc_chc_infra,phcs,117,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_sc_phc_chc_infra,chcs,23,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_sc_phc_chc_infra,dhs,7,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_sc_phc_chc_infra,dhs,169,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,20781,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_sc_phc_chc_infra,phcs,3513,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_sc_phc_chc_infra,chcs,841,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_sc_phc_chc_infra,dhs,13,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_sc_phc_chc_infra,chcs,80,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,1851,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,19,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_sc_phc_chc_infra,phcs,607,cbhi_nhp_2023.pdf,2026-12-21
+2023,West Bengal,IN-WB,19,cbhi_nhp_2023_sc_phc_chc_infra,sub_centres,10357,cbhi_nhp_2023.pdf,2026-12-21
+2023,West Bengal,IN-WB,19,cbhi_nhp_2023_sc_phc_chc_infra,chcs,348,cbhi_nhp_2023.pdf,2026-12-21
+2023,West Bengal,IN-WB,19,cbhi_nhp_2023_sc_phc_chc_infra,sdhs,60,cbhi_nhp_2023.pdf,2026-12-21
+2023,West Bengal,IN-WB,19,cbhi_nhp_2023_sc_phc_chc_infra,dhs,18,cbhi_nhp_2023.pdf,2026-12-21
+2023,West Bengal,IN-WB,19,cbhi_nhp_2023_sc_phc_chc_infra,phcs,1371,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_urban_manpower,doctors_vacant,422,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_urban_manpower,doctors_in_position,70,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,58,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,64,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_urban_manpower,doctors_vacant,411,cbhi_nhp_2023.pdf,2026-12-21
+2023,Assam,IN-AS,18,cbhi_nhp_2023_urban_manpower,doctors_in_position,76,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_urban_manpower,doctors_in_position,22,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,27,cbhi_nhp_2023.pdf,2026-12-21
+2023,Bihar,IN-BR,10,cbhi_nhp_2023_urban_manpower,doctors_vacant,371,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_urban_manpower,doctors_vacant,67,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,8,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chandigarh,IN-CH,4,cbhi_nhp_2023_urban_manpower,doctors_in_position,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_urban_manpower,doctors_in_position,7,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_urban_manpower,doctors_vacant,45,cbhi_nhp_2023.pdf,2026-12-21
+2023,Chhattisgarh,IN-CG,22,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,5,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_urban_manpower,doctors_in_position,0,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,cbhi_nhp_2023_urban_manpower,doctors_vacant,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_urban_manpower,doctors_in_position,20,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,20,cbhi_nhp_2023.pdf,2026-12-21
+2023,Gujarat,IN-GJ,24,cbhi_nhp_2023_urban_manpower,doctors_vacant,77,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_urban_manpower,doctors_vacant,10,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Haryana,IN-HR,6,cbhi_nhp_2023_urban_manpower,doctors_in_position,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_urban_manpower,doctors_in_position,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_urban_manpower,doctors_vacant,35,cbhi_nhp_2023.pdf,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,840,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_urban_manpower,doctors_in_position,902,cbhi_nhp_2023.pdf,2026-12-21
+2023,India,IN-ALL,0,cbhi_nhp_2023_urban_manpower,doctors_vacant,6121,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_urban_manpower,doctors_in_position,114,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_urban_manpower,doctors_vacant,357,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,75,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_urban_manpower,doctors_vacant,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,3,cbhi_nhp_2023.pdf,2026-12-21
+2023,Jharkhand,IN-JH,20,cbhi_nhp_2023_urban_manpower,doctors_in_position,4,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,37,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_urban_manpower,doctors_in_position,50,cbhi_nhp_2023.pdf,2026-12-21
+2023,Karnataka,IN-KA,29,cbhi_nhp_2023_urban_manpower,doctors_vacant,315,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_urban_manpower,doctors_in_position,24,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,29,cbhi_nhp_2023.pdf,2026-12-21
+2023,Kerala,IN-KL,32,cbhi_nhp_2023_urban_manpower,doctors_vacant,159,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,17,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_urban_manpower,doctors_in_position,14,cbhi_nhp_2023.pdf,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,cbhi_nhp_2023_urban_manpower,doctors_vacant,115,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_urban_manpower,doctors_in_position,203,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_urban_manpower,doctors_vacant,1801,cbhi_nhp_2023.pdf,2026-12-21
+2023,Maharashtra,IN-MH,27,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,233,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_urban_manpower,doctors_vacant,119,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_urban_manpower,doctors_in_position,19,cbhi_nhp_2023.pdf,2026-12-21
+2023,Manipur,IN-MN,14,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,20,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,23,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_urban_manpower,doctors_vacant,50,cbhi_nhp_2023.pdf,2026-12-21
+2023,Odisha,IN-OD,21,cbhi_nhp_2023_urban_manpower,doctors_in_position,13,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_urban_manpower,doctors_vacant,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_urban_manpower,doctors_in_position,1,cbhi_nhp_2023.pdf,2026-12-21
+2023,Puducherry,IN-PY,34,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,3,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,5,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_urban_manpower,doctors_vacant,24,cbhi_nhp_2023.pdf,2026-12-21
+2023,Punjab,IN-PB,3,cbhi_nhp_2023_urban_manpower,doctors_in_position,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_urban_manpower,doctors_vacant,810,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,70,cbhi_nhp_2023.pdf,2026-12-21
+2023,Rajasthan,IN-RJ,8,cbhi_nhp_2023_urban_manpower,doctors_in_position,131,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_urban_manpower,doctors_vacant,209,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,19,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tamil Nadu,IN-TN,33,cbhi_nhp_2023_urban_manpower,doctors_in_position,25,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_urban_manpower,doctors_in_position,52,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,56,cbhi_nhp_2023.pdf,2026-12-21
+2023,Telangana,IN-TS,36,cbhi_nhp_2023_urban_manpower,doctors_vacant,428,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,2,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_urban_manpower,doctors_vacant,19,cbhi_nhp_2023.pdf,2026-12-21
+2023,Tripura,IN-TR,16,cbhi_nhp_2023_urban_manpower,doctors_in_position,3,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_urban_manpower,doctors_in_position,12,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_urban_manpower,doctors_vacant,83,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,10,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_urban_manpower,doctors_vacant,176,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_urban_manpower,doctors_sanctioned,39,cbhi_nhp_2023.pdf,2026-12-21
+2023,Uttarakhand,IN-UK,5,cbhi_nhp_2023_urban_manpower,doctors_in_position,23,cbhi_nhp_2023.pdf,2026-12-21
+2023,Andaman and Nicobar Islands,IN-AN,35,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,2,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andaman and Nicobar Islands,IN-AN,35,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,1,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andaman and Nicobar Islands,IN-AN,35,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,3,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andaman and Nicobar Islands,IN-AN,35,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,79,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andaman and Nicobar Islands,IN-AN,35,rhs_rural_urban_vacancy_status,specialist___physician__chc_,3,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andaman and Nicobar Islands,IN-AN,35,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andaman and Nicobar Islands,IN-AN,35,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,4,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andaman and Nicobar Islands,IN-AN,35,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,10,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,245,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,815,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,363,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,rhs_rural_urban_vacancy_status,radiographer__chc_,86,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,585,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,rhs_rural_urban_vacancy_status,specialist___physician__chc_,27,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,491,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Andhra Pradesh,IN-AP,28,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,3328,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,5,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Arunachal Pradesh,IN-AR,12,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Assam,IN-AS,18,rhs_rural_urban_vacancy_status,radiographer__chc_,16,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Assam,IN-AS,18,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,62,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Assam,IN-AS,18,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,427,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Assam,IN-AS,18,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,486,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Assam,IN-AS,18,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Assam,IN-AS,18,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,741,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Assam,IN-AS,18,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,141,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Assam,IN-AS,18,rhs_rural_urban_vacancy_status,specialist___physician__chc_,28,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Bihar,IN-BR,10,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,3321,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Bihar,IN-BR,10,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,29560,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Bihar,IN-BR,10,rhs_rural_urban_vacancy_status,specialist___physician__chc_,199,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Bihar,IN-BR,10,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,8532,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Bihar,IN-BR,10,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,11230,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Bihar,IN-BR,10,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,3113,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Bihar,IN-BR,10,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,3362,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Bihar,IN-BR,10,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chandigarh,IN-CH,4,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,5,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chandigarh,IN-CH,4,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chandigarh,IN-CH,4,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chandigarh,IN-CH,4,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chandigarh,IN-CH,4,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chandigarh,IN-CH,4,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chandigarh,IN-CH,4,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,4,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chandigarh,IN-CH,4,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chhattisgarh,IN-CG,22,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,392,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chhattisgarh,IN-CG,22,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,1212,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chhattisgarh,IN-CG,22,rhs_rural_urban_vacancy_status,radiographer__chc_,21,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chhattisgarh,IN-CG,22,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,417,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chhattisgarh,IN-CG,22,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,629,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chhattisgarh,IN-CG,22,rhs_rural_urban_vacancy_status,specialist___physician__chc_,116,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chhattisgarh,IN-CG,22,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,246,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Chhattisgarh,IN-CG,22,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,219,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,17,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,11,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,1,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_rural_urban_vacancy_status,radiographer__chc_,1,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Delhi,IN-DL,7,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,50,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Delhi,IN-DL,7,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Delhi,IN-DL,7,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,877,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Delhi,IN-DL,7,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,1480,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Delhi,IN-DL,7,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,8,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Delhi,IN-DL,7,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,82,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Delhi,IN-DL,7,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Delhi,IN-DL,7,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Goa,IN-GA,30,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Goa,IN-GA,30,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,6,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Goa,IN-GA,30,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Goa,IN-GA,30,rhs_rural_urban_vacancy_status,specialist___physician__chc_,2,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Goa,IN-GA,30,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,34,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Goa,IN-GA,30,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,44,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Goa,IN-GA,30,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,81,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Goa,IN-GA,30,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,14,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Gujarat,IN-GJ,24,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,807,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Gujarat,IN-GJ,24,rhs_rural_urban_vacancy_status,specialist___physician__chc_,48,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Gujarat,IN-GJ,24,rhs_rural_urban_vacancy_status,radiographer__chc_,18,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Gujarat,IN-GJ,24,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,4269,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Gujarat,IN-GJ,24,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,512,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Gujarat,IN-GJ,24,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,515,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Gujarat,IN-GJ,24,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,825,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Gujarat,IN-GJ,24,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,555,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Haryana,IN-HR,6,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,977,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Haryana,IN-HR,6,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Haryana,IN-HR,6,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,285,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Haryana,IN-HR,6,rhs_rural_urban_vacancy_status,radiographer__chc_,119,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Haryana,IN-HR,6,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,1377,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Haryana,IN-HR,6,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,1996,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Haryana,IN-HR,6,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,1087,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Haryana,IN-HR,6,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,333,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,564,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,2221,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,187,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,293,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,652,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Himachal Pradesh,IN-HP,2,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,169,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,260,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,rhs_rural_urban_vacancy_status,specialist___physician__chc_,32,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,146,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,rhs_rural_urban_vacancy_status,radiographer__chc_,74,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,1139,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,830,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,282,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jammu and Kashmir,IN-JK,1,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,499,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jharkhand,IN-JH,20,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,148,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jharkhand,IN-JH,20,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,5403,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jharkhand,IN-JH,20,rhs_rural_urban_vacancy_status,specialist___physician__chc_,77,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jharkhand,IN-JH,20,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,270,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jharkhand,IN-JH,20,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,232,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jharkhand,IN-JH,20,rhs_rural_urban_vacancy_status,radiographer__chc_,47,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jharkhand,IN-JH,20,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,350,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Jharkhand,IN-JH,20,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,923,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Karnataka,IN-KA,29,rhs_rural_urban_vacancy_status,specialist___physician__chc_,46,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Karnataka,IN-KA,29,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,2206,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Karnataka,IN-KA,29,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,378,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Karnataka,IN-KA,29,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,933,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Karnataka,IN-KA,29,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,4949,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Karnataka,IN-KA,29,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,752,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Karnataka,IN-KA,29,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,1183,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Karnataka,IN-KA,29,rhs_rural_urban_vacancy_status,radiographer__chc_,26,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Kerala,IN-KL,32,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Kerala,IN-KL,32,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,37,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Kerala,IN-KL,32,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,281,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Kerala,IN-KL,32,rhs_rural_urban_vacancy_status,radiographer__chc_,5,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Kerala,IN-KL,32,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,1170,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Kerala,IN-KL,32,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,39,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Kerala,IN-KL,32,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,258,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Kerala,IN-KL,32,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,285,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Ladakh,IN-LA,37,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,102,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Ladakh,IN-LA,37,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,16,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Ladakh,IN-LA,37,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,8,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Ladakh,IN-LA,37,rhs_rural_urban_vacancy_status,specialist___physician__chc_,5,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Ladakh,IN-LA,37,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,116,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Ladakh,IN-LA,37,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,25,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Ladakh,IN-LA,37,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Ladakh,IN-LA,37,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,11,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Lakshadweep,IN-LD,31,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,19,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Lakshadweep,IN-LD,31,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Lakshadweep,IN-LD,31,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,12,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Lakshadweep,IN-LD,31,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,13,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Lakshadweep,IN-LD,31,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,3,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Lakshadweep,IN-LD,31,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,2,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Lakshadweep,IN-LD,31,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Lakshadweep,IN-LD,31,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,4,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,3513,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,11939,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,rhs_rural_urban_vacancy_status,radiographer__chc_,115,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,1443,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,668,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,355,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,1023,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Madhya Pradesh,IN-MP,23,rhs_rural_urban_vacancy_status,specialist___physician__chc_,290,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Maharashtra,IN-MH,27,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,2051,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Maharashtra,IN-MH,27,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,1259,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Maharashtra,IN-MH,27,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,6016,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Maharashtra,IN-MH,27,rhs_rural_urban_vacancy_status,radiographer__chc_,64,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Maharashtra,IN-MH,27,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,1518,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Maharashtra,IN-MH,27,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,710,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Maharashtra,IN-MH,27,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,430,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Maharashtra,IN-MH,27,rhs_rural_urban_vacancy_status,specialist___physician__chc_,31,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Manipur,IN-MN,14,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,424,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Manipur,IN-MN,14,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,17,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Manipur,IN-MN,14,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,46,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Manipur,IN-MN,14,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,136,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Manipur,IN-MN,14,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,288,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Manipur,IN-MN,14,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,3,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Manipur,IN-MN,14,rhs_rural_urban_vacancy_status,specialist___physician__chc_,4,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Manipur,IN-MN,14,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Meghalaya,IN-ML,17,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Meghalaya,IN-ML,17,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,16,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Meghalaya,IN-ML,17,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Meghalaya,IN-ML,17,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,8,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Meghalaya,IN-ML,17,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Meghalaya,IN-ML,17,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,150,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Meghalaya,IN-ML,17,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Meghalaya,IN-ML,17,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,3,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Mizoram,IN-MZ,15,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Mizoram,IN-MZ,15,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Mizoram,IN-MZ,15,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Mizoram,IN-MZ,15,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Mizoram,IN-MZ,15,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Mizoram,IN-MZ,15,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Mizoram,IN-MZ,15,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Mizoram,IN-MZ,15,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Nagaland,IN-NL,13,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Nagaland,IN-NL,13,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Nagaland,IN-NL,13,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Nagaland,IN-NL,13,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Nagaland,IN-NL,13,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Nagaland,IN-NL,13,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Nagaland,IN-NL,13,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Nagaland,IN-NL,13,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Odisha,IN-OD,21,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,1621,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Odisha,IN-OD,21,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,2226,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Odisha,IN-OD,21,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,220,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Odisha,IN-OD,21,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,2227,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Odisha,IN-OD,21,rhs_rural_urban_vacancy_status,specialist___physician__chc_,315,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Odisha,IN-OD,21,rhs_rural_urban_vacancy_status,radiographer__chc_,89,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Odisha,IN-OD,21,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,360,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Odisha,IN-OD,21,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,2834,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Puducherry,IN-PY,34,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Puducherry,IN-PY,34,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,276,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Puducherry,IN-PY,34,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Puducherry,IN-PY,34,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Puducherry,IN-PY,34,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,67,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Puducherry,IN-PY,34,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Puducherry,IN-PY,34,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,1,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Puducherry,IN-PY,34,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,5,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Punjab,IN-PB,3,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,291,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Punjab,IN-PB,3,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,233,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Punjab,IN-PB,3,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,1028,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Punjab,IN-PB,3,rhs_rural_urban_vacancy_status,specialist___physician__chc_,94,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Punjab,IN-PB,3,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,703,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Punjab,IN-PB,3,rhs_rural_urban_vacancy_status,radiographer__chc_,13,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Punjab,IN-PB,3,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,1093,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Punjab,IN-PB,3,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,1541,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Rajasthan,IN-RJ,8,rhs_rural_urban_vacancy_status,radiographer__chc_,403,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Rajasthan,IN-RJ,8,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,2264,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Rajasthan,IN-RJ,8,rhs_rural_urban_vacancy_status,specialist___physician__chc_,291,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Rajasthan,IN-RJ,8,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,1147,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Rajasthan,IN-RJ,8,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,1800,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Rajasthan,IN-RJ,8,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,972,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Rajasthan,IN-RJ,8,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,1249,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Rajasthan,IN-RJ,8,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,2843,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Sikkim,IN-SK,11,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,2,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Sikkim,IN-SK,11,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,312,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Sikkim,IN-SK,11,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Sikkim,IN-SK,11,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Sikkim,IN-SK,11,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Sikkim,IN-SK,11,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,59,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Sikkim,IN-SK,11,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Sikkim,IN-SK,11,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,3,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tamil Nadu,IN-TN,33,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,915,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tamil Nadu,IN-TN,33,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,1144,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tamil Nadu,IN-TN,33,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,369,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tamil Nadu,IN-TN,33,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,525,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tamil Nadu,IN-TN,33,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,1595,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tamil Nadu,IN-TN,33,rhs_rural_urban_vacancy_status,specialist___physician__chc_,16,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tamil Nadu,IN-TN,33,rhs_rural_urban_vacancy_status,radiographer__chc_,59,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tamil Nadu,IN-TN,33,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,1800,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Telangana,IN-TS,36,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,284,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Telangana,IN-TS,36,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,1797,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Telangana,IN-TS,36,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,956,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Telangana,IN-TS,36,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,399,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Telangana,IN-TS,36,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,431,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Telangana,IN-TS,36,rhs_rural_urban_vacancy_status,specialist___physician__chc_,49,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Telangana,IN-TS,36,rhs_rural_urban_vacancy_status,radiographer__chc_,61,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Telangana,IN-TS,36,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,157,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tripura,IN-TR,16,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tripura,IN-TR,16,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tripura,IN-TR,16,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tripura,IN-TR,16,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tripura,IN-TR,16,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tripura,IN-TR,16,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tripura,IN-TR,16,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Tripura,IN-TR,16,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,708,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,4928,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,12619,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,1275,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,rhs_rural_urban_vacancy_status,radiographer__chc_,324,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,rhs_rural_urban_vacancy_status,specialist___physician__chc_,447,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,3122,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttar Pradesh,IN-UP,9,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,3600,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttarakhand,IN-UK,5,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,36,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttarakhand,IN-UK,5,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,323,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttarakhand,IN-UK,5,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,727,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttarakhand,IN-UK,5,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,303,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttarakhand,IN-UK,5,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,93,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttarakhand,IN-UK,5,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,219,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttarakhand,IN-UK,5,rhs_rural_urban_vacancy_status,specialist___physician__chc_,40,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,Uttarakhand,IN-UK,5,rhs_rural_urban_vacancy_status,radiographer__chc_,27,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,West Bengal,IN-WB,19,rhs_rural_urban_vacancy_status,specialist___physician__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,West Bengal,IN-WB,19,rhs_rural_urban_vacancy_status,pharmacists__chc_and_below_,314,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,West Bengal,IN-WB,19,rhs_rural_urban_vacancy_status,radiographer__chc_,0,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,West Bengal,IN-WB,19,rhs_rural_urban_vacancy_status,mpw__m___f__at_phc_and_below,10810,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,West Bengal,IN-WB,19,rhs_rural_urban_vacancy_status,doctors__dh_and_below_,2487,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,West Bengal,IN-WB,19,rhs_rural_urban_vacancy_status,staff_nurses__chc_and_below_,2422,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,West Bengal,IN-WB,19,rhs_rural_urban_vacancy_status,lab_technicians__chc_and_below_,679,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2023,West Bengal,IN-WB,19,rhs_rural_urban_vacancy_status,paramedical_staff__dh_and_sdh_,3901,782c19ad-5833-4745-95b2-31656af47bed,2026-12-21
+2011,Andaman and Nicobar Islands,IN-AN,35,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,4,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Andaman and Nicobar Islands,IN-AN,35,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,19,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Andaman and Nicobar Islands,IN-AN,35,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,114,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Andhra Pradesh,IN-AP,28,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,12522,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Andhra Pradesh,IN-AP,28,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,281,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Andhra Pradesh,IN-AP,28,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,1624,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Arunachal Pradesh,IN-AR,12,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,48,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Arunachal Pradesh,IN-AR,12,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,286,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Arunachal Pradesh,IN-AR,12,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,97,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Assam,IN-AS,18,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,108,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Assam,IN-AS,18,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,4604,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Assam,IN-AS,18,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,938,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Bihar,IN-BR,10,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,9696,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Bihar,IN-BR,10,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,70,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Bihar,IN-BR,10,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,1863,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Chandigarh,IN-CH,4,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,2,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Chandigarh,IN-CH,4,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,17,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Chandigarh,IN-CH,4,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,0,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Chhattisgarh,IN-CG,22,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,148,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Chhattisgarh,IN-CG,22,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,741,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Chhattisgarh,IN-CG,22,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,5076,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,3,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,26,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Dadra and Nagar Haveli and Daman and Diu,IN-DH,38,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,2,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Delhi,IN-DL,7,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,41,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Delhi,IN-DL,7,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,0,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Delhi,IN-DL,7,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,8,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Goa,IN-GA,30,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,175,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Goa,IN-GA,30,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,19,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Goa,IN-GA,30,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,5,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Gujarat,IN-GJ,24,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,305,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Gujarat,IN-GJ,24,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,1123,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Gujarat,IN-GJ,24,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,7274,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Haryana,IN-HR,6,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,2508,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Haryana,IN-HR,6,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,107,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Haryana,IN-HR,6,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,444,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Himachal Pradesh,IN-HP,2,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,2067,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Himachal Pradesh,IN-HP,2,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,76,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Himachal Pradesh,IN-HP,2,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,453,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,India,IN-ALL,0,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,23887,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,India,IN-ALL,0,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,4809,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,India,IN-ALL,0,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,148124,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Jammu and Kashmir,IN-JK,1,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,83,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Jammu and Kashmir,IN-JK,1,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,1907,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Jammu and Kashmir,IN-JK,1,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,397,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Jharkhand,IN-JH,20,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,188,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Jharkhand,IN-JH,20,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,3958,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Jharkhand,IN-JH,20,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,330,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Karnataka3,,,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,180,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Karnataka3,,,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,2310,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Karnataka3,,,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,8870,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Kerala,IN-KL,32,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,4575,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Kerala,IN-KL,32,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,224,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Kerala,IN-KL,32,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,809,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Lakshadweep,IN-LD,31,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,14,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Lakshadweep,IN-LD,31,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,3,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Lakshadweep,IN-LD,31,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,4,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Madhya Pradesh,IN-MP,23,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,333,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Madhya Pradesh,IN-MP,23,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,8869,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Madhya Pradesh,IN-MP,23,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,1156,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Maharashtra,IN-MH,27,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,10580,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Maharashtra,IN-MH,27,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,365,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Maharashtra,IN-MH,27,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,1809,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Manipur,IN-MN,14,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,16,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Manipur,IN-MN,14,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,420,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Manipur,IN-MN,14,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,80,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Meghalaya,IN-ML,17,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,29,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Meghalaya,IN-ML,17,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,109,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Meghalaya,IN-ML,17,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,405,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Mizoram,IN-MZ,15,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,370,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Mizoram,IN-MZ,15,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,9,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Mizoram,IN-MZ,15,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,57,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Nagaland,IN-NL,13,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,21,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Nagaland,IN-NL,13,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,126,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Nagaland,IN-NL,13,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,396,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Odisha1,,,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,6688,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Odisha1,,,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,1228,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Odisha1,,,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,377,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Puducherry,IN-PY,34,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,53,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Puducherry,IN-PY,34,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,24,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Puducherry,IN-PY,34,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,3,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Punjab,IN-PB,3,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,129,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Punjab,IN-PB,3,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,446,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Punjab,IN-PB,3,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,2950,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Rajasthan,IN-RJ,8,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,1517,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Rajasthan,IN-RJ,8,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,11487,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Rajasthan,IN-RJ,8,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,376,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Sikkim,IN-SK,11,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,146,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Sikkim,IN-SK,11,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,24,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Sikkim,IN-SK,11,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,2,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Tamil Nadu2,,,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,8706,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Tamil Nadu2,,,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,385,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Tamil Nadu2,,,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,1204,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Tripura,IN-TR,16,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,632,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Tripura,IN-TR,16,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,79,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Tripura,IN-TR,16,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,11,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Uttar Pradesh,IN-UP,9,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,20521,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Uttar Pradesh,IN-UP,9,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,515,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Uttar Pradesh,IN-UP,9,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,3692,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Uttarakhand,IN-UK,5,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,1765,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Uttarakhand,IN-UK,5,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,239,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,Uttarakhand,IN-UK,5,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,55,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,West Bengal,IN-WB,19,rhs_sc_phc_chc_statewise,as_on_march_2011___chcs,348,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,West Bengal,IN-WB,19,rhs_sc_phc_chc_statewise,as_on_march_2011___phcs,909,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
+2011,West Bengal,IN-WB,19,rhs_sc_phc_chc_statewise,as_on_march_2011___sub_centre,10356,7dd3e51f-36cf-4ff1-88ba-eadad2d6d677,2026-12-21
