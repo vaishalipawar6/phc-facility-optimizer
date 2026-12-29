@@ -1,6 +1,6 @@
 // Reads official Chhattisgarh facility coordinates + MoHFW RHS shortfall in C++,
-// computes nearest-neighbor gaps, finds one candidate hub, and writes an
-// interactive HTML map (Leaflet + OpenStreetMap) with legend & facility popups.
+// computes nearest-neighbor gaps, filters candidate hubs to public-sounding names,
+// and writes an interactive HTML map (Leaflet + OpenStreetMap) with legend & toggle.
 
 #include <algorithm>
 #include <cmath>
@@ -16,6 +16,7 @@ struct Facility {
     double lat = 0.0;
     double lon = 0.0;
     int beds = 0;
+    bool is_public = false;
 };
 
 static std::string next_csv_field(const std::string& line, size_t& pos) {
@@ -44,7 +45,20 @@ static std::string to_lower(std::string s) {
     return s;
 }
 
-// Safe JSON/JS string escaping so quotes or backslashes in hospital names don't break JS
+// Simple name check because Hospital_Category is mostly '0' in the Chhattisgarh slice
+static bool looks_like_public(const std::string& name) {
+    std::string s = to_lower(name);
+    const char* keys[] = {
+        "chc", "phc", "sub centre", "subcentre", "district hospital",
+        "dist hospital", "medical college", "govt", "government",
+        "civil hospital", "primary health", "community health"
+    };
+    for (const char* k : keys) {
+        if (s.find(k) != std::string::npos) return true;
+    }
+    return false;
+}
+
 static std::string escape_js(const std::string& s) {
     std::string out;
     for (char c : s) {
@@ -66,7 +80,6 @@ static bool parse_coords(const std::string& raw, double& lat, double& lon) {
     } catch (...) {
         return false;
     }
-    // Tighter Chhattisgarh bounding box to drop stray coordinate typos
     if (lat < 17.5 || lat > 24.5 || lon < 80.0 || lon > 84.5) return false;
     return true;
 }
@@ -140,6 +153,7 @@ int main() {
 
     std::vector<Facility> cg_points;
     int total_cg_rows = 0;
+    int public_count = 0;
     std::string line;
     while (std::getline(in, line)) {
         if (line.empty()) continue;
@@ -163,6 +177,8 @@ int main() {
         f.district = trim_copy(row[idx_dist]);
         f.lat = lat;
         f.lon = lon;
+        f.is_public = looks_like_public(f.name);
+        if (f.is_public) public_count++;
         if (idx_beds >= 0 && idx_beds < (int)row.size()) {
             try { f.beds = (int)std::stod(trim_copy(row[idx_beds])); } catch (...) { f.beds = 0; }
         }
@@ -180,7 +196,11 @@ int main() {
 
     size_t best_hub = 0;
     double best_avg = 1e9;
+    bool found_public_hub = false;
+
     for (size_t cand = 0; cand < cg_points.size(); ++cand) {
+        if (!cg_points[cand].is_public) continue;
+        found_public_hub = true;
         double sum = 0.0;
         for (size_t i = 0; i < cg_points.size(); ++i) {
             double d = haversine_km(cg_points[i].lat, cg_points[i].lon, cg_points[cand].lat, cg_points[cand].lon);
@@ -188,6 +208,18 @@ int main() {
         }
         double avg = sum / cg_points.size();
         if (avg < best_avg) { best_avg = avg; best_hub = cand; }
+    }
+
+    if (!found_public_hub) {
+        for (size_t cand = 0; cand < cg_points.size(); ++cand) {
+            double sum = 0.0;
+            for (size_t i = 0; i < cg_points.size(); ++i) {
+                double d = haversine_km(cg_points[i].lat, cg_points[i].lon, cg_points[cand].lat, cg_points[cand].lon);
+                sum += std::min(base_dist[i], d);
+            }
+            double avg = sum / cg_points.size();
+            if (avg < best_avg) { best_avg = avg; best_hub = cand; }
+        }
     }
 
     double base_avg = 0.0;
@@ -214,15 +246,15 @@ int main() {
         << "</style></head><body>"
         << "<h2>Chhattisgarh Geocoded Facilities &amp; Hub Gap Check</h2>"
         << "<div class='grid'>"
-        << "<div class='card'><div class='label'>CG Rows / Mapped</div><div class='val'>" << total_cg_rows << " / " << cg_points.size() << "</div></div>"
+        << "<div class='card'><div class='label'>Mapped (Public Match)</div><div class='val'>" << cg_points.size() << " (" << public_count << ")</div></div>"
         << "<div class='card'><div class='label'>Avg Nearest Gap (Before)</div><div class='val'>" << std::round(base_avg * 10) / 10.0 << " km</div></div>"
-        << "<div class='card'><div class='label'>With Candidate Hub</div><div class='val'>" << std::round(best_avg * 10) / 10.0 << " km</div></div>"
+        << "<div class='card'><div class='label'>With Public Hub</div><div class='val'>" << std::round(best_avg * 10) / 10.0 << " km</div></div>"
         << "<div class='card'><div class='label'>RHS Specialists Shortfall</div><div class='val'>" << escape_js(shortfall) << "</div></div>"
         << "</div>"
         << "<div id='map'></div>"
-        << "<p class='note'><b>How to read:</b> Click any dot to see its exact name, district, beds, and distance to the nearest listed facility. "
-        << "Hover for a quick label. Candidate hub: <b>" << escape_js(cg_points[best_hub].name)
-        << " (" << escape_js(cg_points[best_hub].district) << ")</b>. Distances are straight-line estimates from AIKosh directory coordinates.</p>"
+        << "<p class='note'><b>How to read:</b> Candidate hub is restricted to public-sounding names (CHC/PHC/District Hospital/Medical College/Govt): <b>"
+        << escape_js(cg_points[best_hub].name) << " (" << escape_js(cg_points[best_hub].district) << ")</b>. "
+        << "Toggle <b>Public/Govt only</b> in the legend to inspect all mapped points.</p>"
         << "<script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script>"
         << "<script>"
         << "const map = L.map('map').setView([21.27, 81.86], 7);"
@@ -236,31 +268,46 @@ int main() {
             << "\",dist:\"" << escape_js(cg_points[i].district)
             << "\",beds:" << cg_points[i].beds
             << ",gap:" << gap
+            << ",pub:" << (cg_points[i].is_public ? "true" : "false")
             << ",hub:" << (i == best_hub ? "true" : "false") << "},\n";
     }
 
     out << "];\n"
-        << "points.forEach(p => {\n"
-        << "  const color = p.hub ? '#d97706' : (p.gap > 25 ? '#dc2626' : '#2563eb');\n"
-        << "  const radius = p.hub ? 9 : 5;\n"
-        << "  const m = L.circleMarker([p.lat, p.lon], {radius:radius, color:'#fff', weight:1, fillColor:color, fillOpacity:0.9}).addTo(map);\n"
-        << "  const popup = `<b>${p.name}</b><br/>District: ${p.dist}<br/>Beds listed: ${p.beds}<br/>Nearest facility: ${p.gap} km${p.hub ? '<br/><b>&#9733; Recommended Candidate Hub</b>' : ''}`;\n"
-        << "  m.bindPopup(popup);\n"
-        << "  m.bindTooltip(p.name + ' (' + p.dist + ')', {direction:'top'});\n"
-        << "  if (p.hub) { m.openPopup(); }\n"
-        << "});\n"
+        << "const layer = L.layerGroup().addTo(map);\n"
+        << "let publicOnly = false;\n"
+        << "function renderPoints() {\n"
+        << "  layer.clearLayers();\n"
+        << "  points.forEach(p => {\n"
+        << "    if (publicOnly && !p.pub && !p.hub) return;\n"
+        << "    const color = p.hub ? '#d97706' : (p.gap > 25 ? '#dc2626' : '#2563eb');\n"
+        << "    const radius = p.hub ? 9 : 5;\n"
+        << "    const m = L.circleMarker([p.lat, p.lon], {radius:radius, color:'#fff', weight:1, fillColor:color, fillOpacity:0.9});\n"
+        << "    const kind = p.pub ? 'Public/Govt (name match)' : 'Unclassified/Other';\n"
+        << "    const popup = `<b>${p.name}</b><br/>Type: ${kind}<br/>District: ${p.dist}<br/>Beds listed: ${p.beds}<br/>Nearest facility: ${p.gap} km${p.hub ? '<br/><b>&#9733; Selected Public Hub</b>' : ''}`;\n"
+        << "    m.bindPopup(popup);\n"
+        << "    m.bindTooltip(p.name + ' (' + p.dist + ')', {direction:'top'});\n"
+        << "    if (p.hub) { m.openPopup(); }\n"
+        << "    m.addTo(layer);\n"
+        << "  });\n"
+        << "}\n"
+        << "renderPoints();\n"
         << "const legend = L.control({position:'bottomright'});\n"
         << "legend.onAdd = function() {\n"
         << "  const div = L.DomUtil.create('div', 'legend');\n"
         << "  div.innerHTML = '<b>Legend</b><br/>'"
         << "    + '<span class=\"dot\" style=\"background:#2563eb\"></span>&le; 25 km to nearest facility<br/>'"
         << "    + '<span class=\"dot\" style=\"background:#dc2626\"></span>&gt; 25 km (underserved gap)<br/>'"
-        << "    + '<span class=\"dot\" style=\"background:#d97706\"></span>Candidate Hub (biggest gap drop)';\n"
+        << "    + '<span class=\"dot\" style=\"background:#d97706\"></span>Candidate Public Hub<br/>'"
+        << "    + '<label style=\"display:block;margin-top:6px;cursor:pointer\"><input id=\"pubToggle\" type=\"checkbox\"/> Public/Govt only</label>';\n"
+        << "  L.DomEvent.disableClickPropagation(div);\n"
         << "  return div;\n"
         << "};\n"
         << "legend.addTo(map);\n"
+        << "document.getElementById('pubToggle').addEventListener('change', (e) => { publicOnly = e.target.checked; renderPoints(); });\n"
         << "</script></body></html>\n";
 
-    std::cout << "Updated docs/preview.html with Leaflet map, legend, and popups.\n";
+    std::cout << "CG rows: " << total_cg_rows << ", mapped: " << cg_points.size()
+              << ", public matches: " << public_count << "\n"
+              << "Selected hub: " << cg_points[best_hub].name << " (" << cg_points[best_hub].district << ")\n";
     return 0;
 }
