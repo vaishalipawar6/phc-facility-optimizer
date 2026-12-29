@@ -1,6 +1,6 @@
 // Reads official Chhattisgarh facility coordinates + MoHFW RHS shortfall in C++,
-// computes nearest-neighbor gaps, filters candidate hubs to public-sounding names,
-// and writes an interactive HTML map (Leaflet + OpenStreetMap) with legend & toggle.
+// tracks data-quality dropouts, computes nearest-neighbor gaps, filters candidate
+// hubs to public-sounding names, and writes an interactive Leaflet + OSM report.
 
 #include <algorithm>
 #include <cmath>
@@ -70,18 +70,20 @@ static std::string escape_js(const std::string& s) {
     return out;
 }
 
-static bool parse_coords(const std::string& raw, double& lat, double& lon) {
+// Returns: 0 = valid, 1 = missing/unparseable, 2 = outside CG bounding box
+static int parse_coords(const std::string& raw, double& lat, double& lon) {
     std::string cleaned = trim_copy(raw);
+    if (cleaned.empty() || cleaned == "0" || to_lower(cleaned) == "na") return 1;
     size_t comma = cleaned.find(',');
-    if (comma == std::string::npos) return false;
+    if (comma == std::string::npos) return 1;
     try {
         lat = std::stod(trim_copy(cleaned.substr(0, comma)));
         lon = std::stod(trim_copy(cleaned.substr(comma + 1)));
     } catch (...) {
-        return false;
+        return 1;
     }
-    if (lat < 17.5 || lat > 24.5 || lon < 80.0 || lon > 84.5) return false;
-    return true;
+    if (lat < 17.5 || lat > 24.5 || lon < 80.0 || lon > 84.5) return 2;
+    return 0;
 }
 
 static double haversine_km(double lat1, double lon1, double lat2, double lon2) {
@@ -153,8 +155,12 @@ int main() {
 
     std::vector<Facility> cg_points;
     int total_cg_rows = 0;
+    int missing_coord_rows = 0;
+    int out_of_bounds_rows = 0;
+    int zero_bed_mapped_rows = 0;
     int public_count = 0;
     std::string line;
+
     while (std::getline(in, line)) {
         if (line.empty()) continue;
         std::vector<std::string> row;
@@ -170,7 +176,9 @@ int main() {
         total_cg_rows++;
 
         double lat = 0.0, lon = 0.0;
-        if (!parse_coords(row[idx_coord], lat, lon)) continue;
+        int status = parse_coords(row[idx_coord], lat, lon);
+        if (status == 1) { missing_coord_rows++; continue; }
+        if (status == 2) { out_of_bounds_rows++; continue; }
 
         Facility f;
         f.name = trim_copy(row[idx_name]);
@@ -182,6 +190,7 @@ int main() {
         if (idx_beds >= 0 && idx_beds < (int)row.size()) {
             try { f.beds = (int)std::stod(trim_copy(row[idx_beds])); } catch (...) { f.beds = 0; }
         }
+        if (f.beds <= 0) zero_bed_mapped_rows++;
         cg_points.push_back(f);
     }
 
@@ -239,6 +248,8 @@ int main() {
         << ".grid{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}"
         << ".card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;min-width:170px}"
         << ".label{font-size:12px;color:#6b7280}.val{font-size:21px;font-weight:700;margin-top:4px}"
+        << ".audit{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;margin-bottom:14px;max-width:1018px;font-size:13px;line-height:1.55}"
+        << ".audit b{color:#111827}"
         << "#map{height:560px;width:100%;max-width:1050px;border:1px solid #e5e7eb;border-radius:8px}"
         << ".legend{background:#fff;padding:10px 12px;border-radius:6px;border:1px solid #d1d5db;font-size:12px;line-height:1.8}"
         << ".dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}"
@@ -251,6 +262,11 @@ int main() {
         << "<div class='card'><div class='label'>With Public Hub</div><div class='val'>" << std::round(best_avg * 10) / 10.0 << " km</div></div>"
         << "<div class='card'><div class='label'>RHS Specialists Shortfall</div><div class='val'>" << escape_js(shortfall) << "</div></div>"
         << "</div>"
+        << "<div class='audit'><b>Data-Quality Audit (AIKosh Chhattisgarh slice):</b> "
+        << total_cg_rows << " state rows total &rarr; <b>" << cg_points.size() << " mapped</b>, "
+        << missing_coord_rows << " dropped (missing/unparseable coords), "
+        << out_of_bounds_rows << " dropped (outside 17.5&ndash;24.5&deg;N, 80.0&ndash;84.5&deg;E box). "
+        << "Bed counts are 0/blank on " << zero_bed_mapped_rows << " of " << cg_points.size() << " mapped rows, so capacity is not weighted.</div>"
         << "<div id='map'></div>"
         << "<p class='note'><b>How to read:</b> Candidate hub is restricted to public-sounding names (CHC/PHC/District Hospital/Medical College/Govt): <b>"
         << escape_js(cg_points[best_hub].name) << " (" << escape_js(cg_points[best_hub].district) << ")</b>. "
@@ -306,8 +322,10 @@ int main() {
         << "document.getElementById('pubToggle').addEventListener('change', (e) => { publicOnly = e.target.checked; renderPoints(); });\n"
         << "</script></body></html>\n";
 
-    std::cout << "CG rows: " << total_cg_rows << ", mapped: " << cg_points.size()
-              << ", public matches: " << public_count << "\n"
-              << "Selected hub: " << cg_points[best_hub].name << " (" << cg_points[best_hub].district << ")\n";
+    std::cout << "Audit -> total CG: " << total_cg_rows
+              << ", mapped: " << cg_points.size()
+              << ", missing coords: " << missing_coord_rows
+              << ", out-of-bounds: " << out_of_bounds_rows
+              << ", zero/blank beds: " << zero_bed_mapped_rows << "\n";
     return 0;
 }
