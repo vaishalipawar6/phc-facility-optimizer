@@ -4,6 +4,7 @@
 // not real Google Maps / ambulance routing.
 
 #include <cmath>
+#include <algorithm>
 #include <fstream>
 #include <iostream>
 #include <sstream>
