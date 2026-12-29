@@ -1,11 +1,13 @@
 // Reads official Chhattisgarh facility coordinates + MoHFW RHS shortfall in C++,
 // tracks data-quality dropouts, computes nearest-neighbor gaps, filters candidate
-// hubs to public-sounding names, and writes an interactive Leaflet + OSM report.
+// hubs to public-sounding names, and writes an interactive Leaflet + OSM report
+// with district roll-ups and live filters.
 
 #include <algorithm>
 #include <cmath>
 #include <fstream>
 #include <iostream>
+#include <map>
 #include <sstream>
 #include <string>
 #include <vector>
@@ -17,6 +19,13 @@ struct Facility {
     double lon = 0.0;
     int beds = 0;
     bool is_public = false;
+};
+
+struct DistrictStats {
+    int mapped = 0;
+    int public_matches = 0;
+    int over_threshold_base = 0;
+    double sum_gap = 0.0;
 };
 
 static std::string next_csv_field(const std::string& line, size_t& pos) {
@@ -183,6 +192,7 @@ int main() {
         Facility f;
         f.name = trim_copy(row[idx_name]);
         f.district = trim_copy(row[idx_dist]);
+        if (f.district.empty()) f.district = "Unspecified";
         f.lat = lat;
         f.lon = lon;
         f.is_public = looks_like_public(f.name);
@@ -232,8 +242,16 @@ int main() {
     }
 
     double base_avg = 0.0;
-    for (double d : base_dist) base_avg += d;
-    base_avg /= cg_points.size();
+    std::map<std::string, DistrictStats> dist_map;
+    for (size_t i = 0; i < cg_points.size(); ++i) {
+        base_avg += base_dist[i];
+        DistrictStats& ds = dist_map[cg_points[i].district];
+        ds.mapped++;
+        if (cg_points[i].is_public) ds.public_matches++;
+        if (base_dist[i] > 25.0) ds.over_threshold_base++;
+        ds.sum_gap += base_dist[i];
+    }
+    base_avg /= std::max<size_t>(1, cg_points.size());
 
     std::string shortfall = find_cg_shortfall(rhs_path);
 
@@ -249,10 +267,15 @@ int main() {
         << ".card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;min-width:170px}"
         << ".label{font-size:12px;color:#6b7280}.val{font-size:21px;font-weight:700;margin-top:4px}"
         << ".audit{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;margin-bottom:14px;max-width:1018px;font-size:13px;line-height:1.55}"
-        << ".audit b{color:#111827}"
-        << "#map{height:560px;width:100%;max-width:1050px;border:1px solid #e5e7eb;border-radius:8px}"
+        << ".controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;max-width:1050px}"
+        << ".controls select,.controls input{padding:7px 10px;border:1px solid #d1d5db;border-radius:6px;background:#fff;font-size:13px}"
+        << "#map{height:540px;width:100%;max-width:1050px;border:1px solid #e5e7eb;border-radius:8px}"
         << ".legend{background:#fff;padding:10px 12px;border-radius:6px;border:1px solid #d1d5db;font-size:12px;line-height:1.8}"
         << ".dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}"
+        << ".table-wrap{margin-top:16px;max-width:1050px;background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:auto}"
+        << "table{width:100%;border-collapse:collapse;font-size:13px}"
+        << "th,td{padding:9px 12px;border-bottom:1px solid #e5e7eb;text-align:left}"
+        << "th{background:#f3f4f6;font-weight:600;color:#111827}"
         << ".note{font-size:12px;color:#4b5563;margin-top:10px;max-width:1050px}"
         << "</style></head><body>"
         << "<h2>Chhattisgarh Geocoded Facilities &amp; Hub Gap Check</h2>"
@@ -267,10 +290,22 @@ int main() {
         << missing_coord_rows << " dropped (missing/unparseable coords), "
         << out_of_bounds_rows << " dropped (outside 17.5&ndash;24.5&deg;N, 80.0&ndash;84.5&deg;E box). "
         << "Bed counts are 0/blank on " << zero_bed_mapped_rows << " of " << cg_points.size() << " mapped rows, so capacity is not weighted.</div>"
+        << "<div class='controls'>"
+        << "<select id='districtFilter'><option value='ALL'>All districts</option></select>"
+        << "<select id='thresholdFilter'>"
+        << "<option value='15'>Flag gap &gt; 15 km</option>"
+        << "<option value='25' selected>Flag gap &gt; 25 km</option>"
+        << "<option value='40'>Flag gap &gt; 40 km</option>"
+        << "</select>"
+        << "<input id='searchInput' type='text' placeholder='Search facility name...'/>"
+        << "</div>"
         << "<div id='map'></div>"
+        << "<div class='table-wrap'><table><thead><tr>"
+        << "<th>District</th><th>Mapped</th><th>Public Match</th><th>Avg Nearest Gap</th><th>&gt;25 km (Base)</th>"
+        << "</tr></thead><tbody id='districtRows'></tbody></table></div>"
         << "<p class='note'><b>How to read:</b> Candidate hub is restricted to public-sounding names (CHC/PHC/District Hospital/Medical College/Govt): <b>"
         << escape_js(cg_points[best_hub].name) << " (" << escape_js(cg_points[best_hub].district) << ")</b>. "
-        << "Toggle <b>Public/Govt only</b> in the legend to inspect all mapped points.</p>"
+        << "Use the filters above or toggle <b>Public/Govt only</b> in the legend.</p>"
         << "<script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script>"
         << "<script>"
         << "const map = L.map('map').setView([21.27, 81.86], 7);"
@@ -289,13 +324,37 @@ int main() {
     }
 
     out << "];\n"
+        << "const districts = [\n";
+    for (const auto& kv : dist_map) {
+        double avg_d = std::round((kv.second.sum_gap / std::max(1, kv.second.mapped)) * 10) / 10.0;
+        out << "  {name:\"" << escape_js(kv.first)
+            << "\",mapped:" << kv.second.mapped
+            << ",pub:" << kv.second.public_matches
+            << ",avg:" << avg_d
+            << ",over25:" << kv.second.over_threshold_base << "},\n";
+    }
+
+    out << "];\n"
+        << "const distSelect = document.getElementById('districtFilter');\n"
+        << "districts.forEach(d => { const o = document.createElement('option'); o.value = d.name; o.textContent = d.name + ' (' + d.mapped + ')'; distSelect.appendChild(o); });\n"
+        << "const tbody = document.getElementById('districtRows');\n"
+        << "function renderTable() {\n"
+        << "  const sel = distSelect.value;\n"
+        << "  const rows = districts.filter(d => sel === 'ALL' || d.name === sel);\n"
+        << "  tbody.innerHTML = rows.map(d => '<tr><td>' + d.name + '</td><td>' + d.mapped + '</td><td>' + d.pub + '</td><td>' + d.avg + ' km</td><td>' + d.over25 + '</td></tr>').join('');\n"
+        << "}\n"
         << "const layer = L.layerGroup().addTo(map);\n"
         << "let publicOnly = false;\n"
         << "function renderPoints() {\n"
         << "  layer.clearLayers();\n"
+        << "  const selDist = distSelect.value;\n"
+        << "  const thresh = parseFloat(document.getElementById('thresholdFilter').value);\n"
+        << "  const q = document.getElementById('searchInput').value.trim().toLowerCase();\n"
         << "  points.forEach(p => {\n"
         << "    if (publicOnly && !p.pub && !p.hub) return;\n"
-        << "    const color = p.hub ? '#d97706' : (p.gap > 25 ? '#dc2626' : '#2563eb');\n"
+        << "    if (selDist !== 'ALL' && p.dist !== selDist && !p.hub) return;\n"
+        << "    if (q && !p.name.toLowerCase().includes(q) && !p.hub) return;\n"
+        << "    const color = p.hub ? '#d97706' : (p.gap > thresh ? '#dc2626' : '#2563eb');\n"
         << "    const radius = p.hub ? 9 : 5;\n"
         << "    const m = L.circleMarker([p.lat, p.lon], {radius:radius, color:'#fff', weight:1, fillColor:color, fillOpacity:0.9});\n"
         << "    const kind = p.pub ? 'Public/Govt (name match)' : 'Unclassified/Other';\n"
@@ -305,14 +364,15 @@ int main() {
         << "    if (p.hub) { m.openPopup(); }\n"
         << "    m.addTo(layer);\n"
         << "  });\n"
+        << "  renderTable();\n"
         << "}\n"
         << "renderPoints();\n"
         << "const legend = L.control({position:'bottomright'});\n"
         << "legend.onAdd = function() {\n"
         << "  const div = L.DomUtil.create('div', 'legend');\n"
         << "  div.innerHTML = '<b>Legend</b><br/>'"
-        << "    + '<span class=\"dot\" style=\"background:#2563eb\"></span>&le; 25 km to nearest facility<br/>'"
-        << "    + '<span class=\"dot\" style=\"background:#dc2626\"></span>&gt; 25 km (underserved gap)<br/>'"
+        << "    + '<span class=\"dot\" style=\"background:#2563eb\"></span>Within gap threshold<br/>'"
+        << "    + '<span class=\"dot\" style=\"background:#dc2626\"></span>Above gap threshold<br/>'"
         << "    + '<span class=\"dot\" style=\"background:#d97706\"></span>Candidate Public Hub<br/>'"
         << "    + '<label style=\"display:block;margin-top:6px;cursor:pointer\"><input id=\"pubToggle\" type=\"checkbox\"/> Public/Govt only</label>';\n"
         << "  L.DomEvent.disableClickPropagation(div);\n"
@@ -320,12 +380,11 @@ int main() {
         << "};\n"
         << "legend.addTo(map);\n"
         << "document.getElementById('pubToggle').addEventListener('change', (e) => { publicOnly = e.target.checked; renderPoints(); });\n"
+        << "distSelect.addEventListener('change', renderPoints);\n"
+        << "document.getElementById('thresholdFilter').addEventListener('change', renderPoints);\n"
+        << "document.getElementById('searchInput').addEventListener('input', renderPoints);\n"
         << "</script></body></html>\n";
 
-    std::cout << "Audit -> total CG: " << total_cg_rows
-              << ", mapped: " << cg_points.size()
-              << ", missing coords: " << missing_coord_rows
-              << ", out-of-bounds: " << out_of_bounds_rows
-              << ", zero/blank beds: " << zero_bed_mapped_rows << "\n";
+    std::cout << "Districts summarized: " << dist_map.size() << "\n";
     return 0;
 }

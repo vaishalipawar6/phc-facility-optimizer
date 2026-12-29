@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chhattisgarh Health Facility Map</title><link rel='stylesheet' href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'/><style>body{font-family:Arial,sans-serif;margin:20px;background:#f7f8fa;color:#1f2937}h2{margin:0 0 14px 0}.grid{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}.card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;min-width:170px}.label{font-size:12px;color:#6b7280}.val{font-size:21px;font-weight:700;margin-top:4px}.audit{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;margin-bottom:14px;max-width:1018px;font-size:13px;line-height:1.55}.audit b{color:#111827}#map{height:560px;width:100%;max-width:1050px;border:1px solid #e5e7eb;border-radius:8px}.legend{background:#fff;padding:10px 12px;border-radius:6px;border:1px solid #d1d5db;font-size:12px;line-height:1.8}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}.note{font-size:12px;color:#4b5563;margin-top:10px;max-width:1050px}</style></head><body><h2>Chhattisgarh Geocoded Facilities &amp; Hub Gap Check</h2><div class='grid'><div class='card'><div class='label'>Mapped (Public Match)</div><div class='val'>182 (27)</div></div><div class='card'><div class='label'>Avg Nearest Gap (Before)</div><div class='val'>5.5 km</div></div><div class='card'><div class='label'>With Public Hub</div><div class='val'>5.2 km</div></div><div class='card'><div class='label'>RHS Specialists Shortfall</div><div class='val'>1599 (2023)</div></div></div><div class='audit'><b>Data-Quality Audit (AIKosh Chhattisgarh slice):</b> 445 state rows total &rarr; <b>182 mapped</b>, 226 dropped (missing/unparseable coords), 37 dropped (outside 17.5&ndash;24.5&deg;N, 80.0&ndash;84.5&deg;E box). Bed counts are 0/blank on 182 of 182 mapped rows, so capacity is not weighted.</div><div id='map'></div><p class='note'><b>How to read:</b> Candidate hub is restricted to public-sounding names (CHC/PHC/District Hospital/Medical College/Govt): <b>PHC Bagbahar ( Pathalgaon) (Jashpur)</b>. Toggle <b>Public/Govt only</b> in the legend to inspect all mapped points.</p><script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script><script>const map = L.map('map').setView([21.27, 81.86], 7);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);const points = [
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chhattisgarh Health Facility Map</title><link rel='stylesheet' href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'/><style>body{font-family:Arial,sans-serif;margin:20px;background:#f7f8fa;color:#1f2937}h2{margin:0 0 14px 0}.grid{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}.card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;min-width:170px}.label{font-size:12px;color:#6b7280}.val{font-size:21px;font-weight:700;margin-top:4px}.audit{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;margin-bottom:14px;max-width:1018px;font-size:13px;line-height:1.55}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;max-width:1050px}.controls select,.controls input{padding:7px 10px;border:1px solid #d1d5db;border-radius:6px;background:#fff;font-size:13px}#map{height:540px;width:100%;max-width:1050px;border:1px solid #e5e7eb;border-radius:8px}.legend{background:#fff;padding:10px 12px;border-radius:6px;border:1px solid #d1d5db;font-size:12px;line-height:1.8}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}.table-wrap{margin-top:16px;max-width:1050px;background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px 12px;border-bottom:1px solid #e5e7eb;text-align:left}th{background:#f3f4f6;font-weight:600;color:#111827}.note{font-size:12px;color:#4b5563;margin-top:10px;max-width:1050px}</style></head><body><h2>Chhattisgarh Geocoded Facilities &amp; Hub Gap Check</h2><div class='grid'><div class='card'><div class='label'>Mapped (Public Match)</div><div class='val'>182 (27)</div></div><div class='card'><div class='label'>Avg Nearest Gap (Before)</div><div class='val'>5.5 km</div></div><div class='card'><div class='label'>With Public Hub</div><div class='val'>5.2 km</div></div><div class='card'><div class='label'>RHS Specialists Shortfall</div><div class='val'>1599 (2023)</div></div></div><div class='audit'><b>Data-Quality Audit (AIKosh Chhattisgarh slice):</b> 445 state rows total &rarr; <b>182 mapped</b>, 226 dropped (missing/unparseable coords), 37 dropped (outside 17.5&ndash;24.5&deg;N, 80.0&ndash;84.5&deg;E box). Bed counts are 0/blank on 182 of 182 mapped rows, so capacity is not weighted.</div><div class='controls'><select id='districtFilter'><option value='ALL'>All districts</option></select><select id='thresholdFilter'><option value='15'>Flag gap &gt; 15 km</option><option value='25' selected>Flag gap &gt; 25 km</option><option value='40'>Flag gap &gt; 40 km</option></select><input id='searchInput' type='text' placeholder='Search facility name...'/></div><div id='map'></div><div class='table-wrap'><table><thead><tr><th>District</th><th>Mapped</th><th>Public Match</th><th>Avg Nearest Gap</th><th>&gt;25 km (Base)</th></tr></thead><tbody id='districtRows'></tbody></table></div><p class='note'><b>How to read:</b> Candidate hub is restricted to public-sounding names (CHC/PHC/District Hospital/Medical College/Govt): <b>PHC Bagbahar ( Pathalgaon) (Jashpur)</b>. Use the filters above or toggle <b>Public/Govt only</b> in the legend.</p><script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script><script>const map = L.map('map').setView([21.27, 81.86], 7);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);const points = [
   {lat:19.0862,lon:82.0269,name:"Bansal Nursing Home",dist:"Bastar",beds:0,gap:2.4,pub:false,hub:false},
   {lat:19.0741,lon:82.008,name:"M P M Hospital",dist:"Bastar",beds:0,gap:0,pub:false,hub:false},
   {lat:19.0741,lon:82.008,name:"Government Medical College",dist:"Bastar",beds:0,gap:0,pub:true,hub:false},
@@ -182,13 +182,46 @@
   {lat:23.1355,lon:83.1818,name:"Shriram Hospital",dist:"Surguja",beds:0,gap:23.2,pub:false,hub:false},
   {lat:23.1828,lon:82.9611,name:"Community Health Center",dist:"Surguja",beds:0,gap:23.2,pub:true,hub:false},
 ];
+const districts = [
+  {name:"Bastar",mapped:3,pub:1,avg:0.8,over25:0},
+  {name:"Bijapur",mapped:3,pub:3,avg:38.8,over25:3},
+  {name:"Bilaspur",mapped:23,pub:0,avg:5.5,over25:2},
+  {name:"Dantewada",mapped:3,pub:2,avg:2.5,over25:0},
+  {name:"Dhamtari",mapped:4,pub:4,avg:19.2,over25:0},
+  {name:"Durg",mapped:34,pub:1,avg:1.3,over25:0},
+  {name:"Janjgir-Champa",mapped:1,pub:0,avg:31.3,over25:1},
+  {name:"Jashpur",mapped:2,pub:1,avg:54.8,over25:2},
+  {name:"Kabirdham",mapped:2,pub:1,avg:31.9,over25:2},
+  {name:"Kanker",mapped:1,pub:0,avg:64.7,over25:1},
+  {name:"Korba",mapped:8,pub:1,avg:3.9,over25:0},
+  {name:"Mahasamund",mapped:1,pub:1,avg:28.9,over25:1},
+  {name:"Mungeli",mapped:3,pub:0,avg:0.2,over25:0},
+  {name:"Narayanpur",mapped:1,pub:0,avg:65.7,over25:1},
+  {name:"Raigarh",mapped:9,pub:3,avg:6.7,over25:2},
+  {name:"Raipur",mapped:72,pub:3,avg:1.7,over25:2},
+  {name:"Rajnandgaon",mapped:10,pub:5,avg:0,over25:0},
+  {name:"Surguja",mapped:2,pub:1,avg:23.2,over25:0},
+];
+const distSelect = document.getElementById('districtFilter');
+districts.forEach(d => { const o = document.createElement('option'); o.value = d.name; o.textContent = d.name + ' (' + d.mapped + ')'; distSelect.appendChild(o); });
+const tbody = document.getElementById('districtRows');
+function renderTable() {
+  const sel = distSelect.value;
+  const rows = districts.filter(d => sel === 'ALL' || d.name === sel);
+  tbody.innerHTML = rows.map(d => '<tr><td>' + d.name + '</td><td>' + d.mapped + '</td><td>' + d.pub + '</td><td>' + d.avg + ' km</td><td>' + d.over25 + '</td></tr>').join('');
+}
 const layer = L.layerGroup().addTo(map);
 let publicOnly = false;
 function renderPoints() {
   layer.clearLayers();
+  const selDist = distSelect.value;
+  const thresh = parseFloat(document.getElementById('thresholdFilter').value);
+  const q = document.getElementById('searchInput').value.trim().toLowerCase();
   points.forEach(p => {
     if (publicOnly && !p.pub && !p.hub) return;
-    const color = p.hub ? '#d97706' : (p.gap > 25 ? '#dc2626' : '#2563eb');
+    if (selDist !== 'ALL' && p.dist !== selDist && !p.hub) return;
+    if (q && !p.name.toLowerCase().includes(q) && !p.hub) return;
+    const color = p.hub ? '#d97706' : (p.gap > thresh ? '#dc2626' : '#2563eb');
     const radius = p.hub ? 9 : 5;
     const m = L.circleMarker([p.lat, p.lon], {radius:radius, color:'#fff', weight:1, fillColor:color, fillOpacity:0.9});
     const kind = p.pub ? 'Public/Govt (name match)' : 'Unclassified/Other';
@@ -198,15 +231,19 @@ function renderPoints() {
     if (p.hub) { m.openPopup(); }
     m.addTo(layer);
   });
+  renderTable();
 }
 renderPoints();
 const legend = L.control({position:'bottomright'});
 legend.onAdd = function() {
   const div = L.DomUtil.create('div', 'legend');
-  div.innerHTML = '<b>Legend</b><br/>'    + '<span class="dot" style="background:#2563eb"></span>&le; 25 km to nearest facility<br/>'    + '<span class="dot" style="background:#dc2626"></span>&gt; 25 km (underserved gap)<br/>'    + '<span class="dot" style="background:#d97706"></span>Candidate Public Hub<br/>'    + '<label style="display:block;margin-top:6px;cursor:pointer"><input id="pubToggle" type="checkbox"/> Public/Govt only</label>';
+  div.innerHTML = '<b>Legend</b><br/>'    + '<span class="dot" style="background:#2563eb"></span>Within gap threshold<br/>'    + '<span class="dot" style="background:#dc2626"></span>Above gap threshold<br/>'    + '<span class="dot" style="background:#d97706"></span>Candidate Public Hub<br/>'    + '<label style="display:block;margin-top:6px;cursor:pointer"><input id="pubToggle" type="checkbox"/> Public/Govt only</label>';
   L.DomEvent.disableClickPropagation(div);
   return div;
 };
 legend.addTo(map);
 document.getElementById('pubToggle').addEventListener('change', (e) => { publicOnly = e.target.checked; renderPoints(); });
+distSelect.addEventListener('change', renderPoints);
+document.getElementById('thresholdFilter').addEventListener('change', renderPoints);
+document.getElementById('searchInput').addEventListener('input', renderPoints);
 </script></body></html>
