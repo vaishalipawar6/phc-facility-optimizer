@@ -1,7 +1,7 @@
 // Reads official Chhattisgarh facility coordinates + MoHFW RHS shortfall in C++,
 // tracks data-quality dropouts, computes nearest-neighbor gaps, filters candidate
-// hubs to public-sounding names, and writes an interactive Leaflet + OSM report
-// with district roll-ups and live filters.
+// hubs to public-sounding names, draws before/after catchment lines, and writes
+// an interactive Leaflet + OSM report with district roll-ups and filters.
 
 #include <algorithm>
 #include <cmath>
@@ -241,9 +241,16 @@ int main() {
         }
     }
 
+    std::vector<double> after_dist(cg_points.size(), 0.0);
+    int improved_count = 0;
     double base_avg = 0.0;
     std::map<std::string, DistrictStats> dist_map;
+
     for (size_t i = 0; i < cg_points.size(); ++i) {
+        double d_hub = haversine_km(cg_points[i].lat, cg_points[i].lon, cg_points[best_hub].lat, cg_points[best_hub].lon);
+        after_dist[i] = std::min(base_dist[i], d_hub);
+        if (i != best_hub && d_hub < base_dist[i]) improved_count++;
+
         base_avg += base_dist[i];
         DistrictStats& ds = dist_map[cg_points[i].district];
         ds.mapped++;
@@ -269,6 +276,7 @@ int main() {
         << ".audit{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;margin-bottom:14px;max-width:1018px;font-size:13px;line-height:1.55}"
         << ".controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;max-width:1050px}"
         << ".controls select,.controls input{padding:7px 10px;border:1px solid #d1d5db;border-radius:6px;background:#fff;font-size:13px}"
+        << ".controls label{font-size:13px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}"
         << "#map{height:540px;width:100%;max-width:1050px;border:1px solid #e5e7eb;border-radius:8px}"
         << ".legend{background:#fff;padding:10px 12px;border-radius:6px;border:1px solid #d1d5db;font-size:12px;line-height:1.8}"
         << ".dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}"
@@ -298,27 +306,34 @@ int main() {
         << "<option value='40'>Flag gap &gt; 40 km</option>"
         << "</select>"
         << "<input id='searchInput' type='text' placeholder='Search facility name...'/>"
+        << "<label><input id='linesToggle' type='checkbox' checked/> Catchment lines (" << improved_count << " improved)</label>"
         << "</div>"
         << "<div id='map'></div>"
         << "<div class='table-wrap'><table><thead><tr>"
         << "<th>District</th><th>Mapped</th><th>Public Match</th><th>Avg Nearest Gap</th><th>&gt;25 km (Base)</th>"
         << "</tr></thead><tbody id='districtRows'></tbody></table></div>"
-        << "<p class='note'><b>How to read:</b> Candidate hub is restricted to public-sounding names (CHC/PHC/District Hospital/Medical College/Govt): <b>"
-        << escape_js(cg_points[best_hub].name) << " (" << escape_js(cg_points[best_hub].district) << ")</b>. "
-        << "Use the filters above or toggle <b>Public/Govt only</b> in the legend.</p>"
+        << "<p class='note'><b>How to read:</b> Dashed amber lines connect the selected public hub (<b>"
+        << escape_js(cg_points[best_hub].name) << ", " << escape_js(cg_points[best_hub].district)
+        << "</b>) to facilities whose straight-line nearest gap drops. Caveat: Haversine distance is a proxy, not road or monsoon routing.</p>"
         << "<script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script>"
         << "<script>"
         << "const map = L.map('map').setView([21.27, 81.86], 7);"
         << "L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);"
+        << "const hub = {lat:" << cg_points[best_hub].lat << ",lon:" << cg_points[best_hub].lon
+        << ",name:\"" << escape_js(cg_points[best_hub].name) << "\"};\n"
         << "const points = [\n";
 
     for (size_t i = 0; i < cg_points.size(); ++i) {
-        double gap = std::round(base_dist[i] * 10) / 10.0;
+        double gap_base = std::round(base_dist[i] * 10) / 10.0;
+        double gap_after = std::round(after_dist[i] * 10) / 10.0;
+        bool improved = (i != best_hub && after_dist[i] < base_dist[i] - 1e-6);
         out << "  {lat:" << cg_points[i].lat << ",lon:" << cg_points[i].lon
             << ",name:\"" << escape_js(cg_points[i].name)
             << "\",dist:\"" << escape_js(cg_points[i].district)
             << "\",beds:" << cg_points[i].beds
-            << ",gap:" << gap
+            << ",gap:" << gap_base
+            << ",after:" << gap_after
+            << ",improved:" << (improved ? "true" : "false")
             << ",pub:" << (cg_points[i].is_public ? "true" : "false")
             << ",hub:" << (i == best_hub ? "true" : "false") << "},\n";
     }
@@ -344,12 +359,15 @@ int main() {
         << "  tbody.innerHTML = rows.map(d => '<tr><td>' + d.name + '</td><td>' + d.mapped + '</td><td>' + d.pub + '</td><td>' + d.avg + ' km</td><td>' + d.over25 + '</td></tr>').join('');\n"
         << "}\n"
         << "const layer = L.layerGroup().addTo(map);\n"
+        << "const lineLayer = L.layerGroup().addTo(map);\n"
         << "let publicOnly = false;\n"
         << "function renderPoints() {\n"
         << "  layer.clearLayers();\n"
+        << "  lineLayer.clearLayers();\n"
         << "  const selDist = distSelect.value;\n"
         << "  const thresh = parseFloat(document.getElementById('thresholdFilter').value);\n"
         << "  const q = document.getElementById('searchInput').value.trim().toLowerCase();\n"
+        << "  const showLines = document.getElementById('linesToggle').checked;\n"
         << "  points.forEach(p => {\n"
         << "    if (publicOnly && !p.pub && !p.hub) return;\n"
         << "    if (selDist !== 'ALL' && p.dist !== selDist && !p.hub) return;\n"
@@ -358,11 +376,15 @@ int main() {
         << "    const radius = p.hub ? 9 : 5;\n"
         << "    const m = L.circleMarker([p.lat, p.lon], {radius:radius, color:'#fff', weight:1, fillColor:color, fillOpacity:0.9});\n"
         << "    const kind = p.pub ? 'Public/Govt (name match)' : 'Unclassified/Other';\n"
-        << "    const popup = `<b>${p.name}</b><br/>Type: ${kind}<br/>District: ${p.dist}<br/>Beds listed: ${p.beds}<br/>Nearest facility: ${p.gap} km${p.hub ? '<br/><b>&#9733; Selected Public Hub</b>' : ''}`;\n"
+        << "    const gapLine = p.improved ? `Nearest: ${p.gap} km &rarr; ${p.after} km` : `Nearest facility: ${p.gap} km`;\n"
+        << "    const popup = `<b>${p.name}</b><br/>Type: ${kind}<br/>District: ${p.dist}<br/>Beds listed: ${p.beds}<br/>${gapLine}${p.hub ? '<br/><b>&#9733; Selected Public Hub</b>' : ''}`;\n"
         << "    m.bindPopup(popup);\n"
         << "    m.bindTooltip(p.name + ' (' + p.dist + ')', {direction:'top'});\n"
         << "    if (p.hub) { m.openPopup(); }\n"
         << "    m.addTo(layer);\n"
+        << "    if (showLines && p.improved) {\n"
+        << "      L.polyline([[hub.lat, hub.lon], [p.lat, p.lon]], {color:'#d97706', weight:1.5, opacity:0.65, dashArray:'4,5'}).addTo(lineLayer);\n"
+        << "    }\n"
         << "  });\n"
         << "  renderTable();\n"
         << "}\n"
@@ -383,8 +405,9 @@ int main() {
         << "distSelect.addEventListener('change', renderPoints);\n"
         << "document.getElementById('thresholdFilter').addEventListener('change', renderPoints);\n"
         << "document.getElementById('searchInput').addEventListener('input', renderPoints);\n"
+        << "document.getElementById('linesToggle').addEventListener('change', renderPoints);\n"
         << "</script></body></html>\n";
 
-    std::cout << "Districts summarized: " << dist_map.size() << "\n";
+    std::cout << "Improved facilities with hub: " << improved_count << "\n";
     return 0;
 }
