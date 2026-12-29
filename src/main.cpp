@@ -1,10 +1,9 @@
-// Quick C++ tool to check Chhattisgarh health facility spread from the AIKosh CSV
-// and spit out a simple HTML/SVG map so I don't have to stare at terminal numbers.
-// Note: road travel time here is an approx straight-line km proxy * 1.4 detour factor,
-// not real Google Maps / ambulance routing.
+// Reads official Chhattisgarh facility coordinates + MoHFW RHS shortfall in C++,
+// computes nearest-neighbor gaps, finds one candidate hub, and writes an
+// interactive HTML map (Leaflet + OpenStreetMap) with legend & facility popups.
 
-#include <cmath>
 #include <algorithm>
+#include <cmath>
 #include <fstream>
 #include <iostream>
 #include <sstream>
@@ -19,20 +18,14 @@ struct Facility {
     int beds = 0;
 };
 
-// Pulls one CSV field while respecting double quotes (Location_Coordinates has a comma inside)
 static std::string next_csv_field(const std::string& line, size_t& pos) {
     std::string out;
     bool in_quotes = false;
-
     while (pos < line.size()) {
         char c = line[pos++];
-        if (c == '"') {
-            in_quotes = !in_quotes;
-        } else if (c == ',' && !in_quotes) {
-            break;
-        } else {
-            out.push_back(c);
-        }
+        if (c == '"') in_quotes = !in_quotes;
+        else if (c == ',' && !in_quotes) break;
+        else out.push_back(c);
     }
     return out;
 }
@@ -51,14 +44,13 @@ static std::string to_lower(std::string s) {
     return s;
 }
 
-// Very basic XML/HTML escaping so hospital names with '&' don't break the SVG
-static std::string escape_html(const std::string& s) {
+// Safe JSON/JS string escaping so quotes or backslashes in hospital names don't break JS
+static std::string escape_js(const std::string& s) {
     std::string out;
     for (char c : s) {
-        if (c == '&') out += "&amp;";
-        else if (c == '<') out += "&lt;";
-        else if (c == '>') out += "&gt;";
-        else if (c == '"') out += "&quot;";
+        if (c == '\\') out += "\\\\";
+        else if (c == '"') out += "\\\"";
+        else if (c == '\n' || c == '\r') out += " ";
         else out.push_back(c);
     }
     return out;
@@ -68,16 +60,14 @@ static bool parse_coords(const std::string& raw, double& lat, double& lon) {
     std::string cleaned = trim_copy(raw);
     size_t comma = cleaned.find(',');
     if (comma == std::string::npos) return false;
-
     try {
         lat = std::stod(trim_copy(cleaned.substr(0, comma)));
         lon = std::stod(trim_copy(cleaned.substr(comma + 1)));
     } catch (...) {
         return false;
     }
-
-    // Rough bounding box check for Chhattisgarh so stray typos don't ruin the map scale
-    if (lat < 17.0 || lat > 25.0 || lon < 79.0 || lon > 85.0) return false;
+    // Tighter Chhattisgarh bounding box to drop stray coordinate typos
+    if (lat < 17.5 || lat > 24.5 || lon < 80.0 || lon > 84.5) return false;
     return true;
 }
 
@@ -92,26 +82,22 @@ static double haversine_km(double lat1, double lon1, double lat2, double lon2) {
     return 2.0 * R * std::asin(std::min(1.0, std::sqrt(a)));
 }
 
-// Reads the RHS file just to grab Chhattisgarh's latest specialists_shortfall if present
 static std::string find_cg_shortfall(const std::string& rhs_path) {
     std::ifstream in(rhs_path);
     if (!in.is_open()) return "N/A";
-
     std::string line;
-    std::getline(in, line); // skip header
+    std::getline(in, line);
     std::string latest = "N/A";
-
     while (std::getline(in, line)) {
         if (line.empty()) continue;
         size_t pos = 0;
         std::string year = next_csv_field(line, pos);
         std::string state = to_lower(trim_copy(next_csv_field(line, pos)));
-        next_csv_field(line, pos); // iso
-        next_csv_field(line, pos); // lgd
-        next_csv_field(line, pos); // sub_series
+        next_csv_field(line, pos);
+        next_csv_field(line, pos);
+        next_csv_field(line, pos);
         std::string metric = trim_copy(next_csv_field(line, pos));
         std::string val = trim_copy(next_csv_field(line, pos));
-
         if (state.find("chhattisgarh") != std::string::npos && metric == "specialists_shortfall") {
             latest = val + " (" + year + ")";
         }
@@ -132,7 +118,6 @@ int main() {
     std::string header;
     if (!std::getline(in, header)) return 1;
 
-    // Map column names once instead of hardcoding magic numbers blindly
     std::vector<std::string> cols;
     {
         size_t pos = 0;
@@ -148,16 +133,14 @@ int main() {
         else if (c == "District") idx_dist = i;
         else if (c == "Total_Num_Beds") idx_beds = i;
     }
-
     if (idx_coord < 0 || idx_name < 0 || idx_state < 0 || idx_dist < 0) {
-        std::cerr << "Missing expected columns in hospital_directory.csv\n";
+        std::cerr << "Missing expected columns.\n";
         return 1;
     }
 
     std::vector<Facility> cg_points;
     int total_cg_rows = 0;
     std::string line;
-
     while (std::getline(in, line)) {
         if (line.empty()) continue;
         std::vector<std::string> row;
@@ -169,9 +152,7 @@ int main() {
             if (pos >= line.size() && line[pos - 1] != ',') break;
         }
         if ((int)row.size() <= std::max({idx_coord, idx_name, idx_state, idx_dist})) continue;
-
-        std::string state_l = to_lower(trim_copy(row[idx_state]));
-        if (state_l.find("chhattisgarh") == std::string::npos) continue;
+        if (to_lower(trim_copy(row[idx_state])).find("chhattisgarh") == std::string::npos) continue;
         total_cg_rows++;
 
         double lat = 0.0, lon = 0.0;
@@ -183,21 +164,11 @@ int main() {
         f.lat = lat;
         f.lon = lon;
         if (idx_beds >= 0 && idx_beds < (int)row.size()) {
-            try {
-                f.beds = (int)std::stod(trim_copy(row[idx_beds]));
-            } catch (...) {
-                f.beds = 0;
-            }
+            try { f.beds = (int)std::stod(trim_copy(row[idx_beds])); } catch (...) { f.beds = 0; }
         }
         cg_points.push_back(f);
     }
 
-    if (cg_points.empty()) {
-        std::cerr << "No valid Chhattisgarh coordinates found.\n";
-        return 1;
-    }
-
-    // Current nearest-facility distance (km) for each geocoded point
     std::vector<double> base_dist(cg_points.size(), 1e9);
     for (size_t i = 0; i < cg_points.size(); ++i) {
         for (size_t j = 0; j < cg_points.size(); ++j) {
@@ -207,21 +178,16 @@ int main() {
         }
     }
 
-    // Pick the most isolated point as a candidate hub and check how much average gap drops
     size_t best_hub = 0;
     double best_avg = 1e9;
     for (size_t cand = 0; cand < cg_points.size(); ++cand) {
         double sum = 0.0;
         for (size_t i = 0; i < cg_points.size(); ++i) {
             double d = haversine_km(cg_points[i].lat, cg_points[i].lon, cg_points[cand].lat, cg_points[cand].lon);
-            double improved = std::min(base_dist[i], d);
-            sum += improved;
+            sum += std::min(base_dist[i], d);
         }
         double avg = sum / cg_points.size();
-        if (avg < best_avg) {
-            best_avg = avg;
-            best_hub = cand;
-        }
+        if (avg < best_avg) { best_avg = avg; best_hub = cand; }
     }
 
     double base_avg = 0.0;
@@ -230,47 +196,71 @@ int main() {
 
     std::string shortfall = find_cg_shortfall(rhs_path);
 
-    // Write a self-contained HTML + SVG report so it's easy to screenshot or host on GitHub Pages
     std::ofstream out("docs/preview.html");
-    out << "<!doctype html><html><head><meta charset='utf-8'><title>CG Facility Spread</title>"
-        << "<style>body{font-family:Arial,sans-serif;margin:24px;background:#f7f8fa;color:#1f2937}"
-        << ".grid{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:16px}"
-        << ".card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:14px 18px;min-width:180px}"
-        << ".label{font-size:12px;color:#6b7280}.val{font-size:22px;font-weight:700;margin-top:4px}"
-        << "svg{background:#fff;border:1px solid #e5e7eb;border-radius:8px;width:100%;max-width:900px;height:auto}"
-        << ".note{font-size:12px;color:#4b5563;margin-top:12px}</style></head><body>"
+    out << "<!doctype html><html><head><meta charset='utf-8'>"
+        << "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+        << "<title>Chhattisgarh Health Facility Map</title>"
+        << "<link rel='stylesheet' href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'/>"
+        << "<style>"
+        << "body{font-family:Arial,sans-serif;margin:20px;background:#f7f8fa;color:#1f2937}"
+        << "h2{margin:0 0 14px 0}"
+        << ".grid{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}"
+        << ".card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;min-width:170px}"
+        << ".label{font-size:12px;color:#6b7280}.val{font-size:21px;font-weight:700;margin-top:4px}"
+        << "#map{height:560px;width:100%;max-width:1050px;border:1px solid #e5e7eb;border-radius:8px}"
+        << ".legend{background:#fff;padding:10px 12px;border-radius:6px;border:1px solid #d1d5db;font-size:12px;line-height:1.8}"
+        << ".dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}"
+        << ".note{font-size:12px;color:#4b5563;margin-top:10px;max-width:1050px}"
+        << "</style></head><body>"
         << "<h2>Chhattisgarh Geocoded Facilities &amp; Hub Gap Check</h2>"
         << "<div class='grid'>"
         << "<div class='card'><div class='label'>CG Rows / Mapped</div><div class='val'>" << total_cg_rows << " / " << cg_points.size() << "</div></div>"
         << "<div class='card'><div class='label'>Avg Nearest Gap (Before)</div><div class='val'>" << std::round(base_avg * 10) / 10.0 << " km</div></div>"
         << "<div class='card'><div class='label'>With Candidate Hub</div><div class='val'>" << std::round(best_avg * 10) / 10.0 << " km</div></div>"
-        << "<div class='card'><div class='label'>RHS Specialists Shortfall</div><div class='val'>" << escape_html(shortfall) << "</div></div>"
-        << "</div>";
+        << "<div class='card'><div class='label'>RHS Specialists Shortfall</div><div class='val'>" << escape_js(shortfall) << "</div></div>"
+        << "</div>"
+        << "<div id='map'></div>"
+        << "<p class='note'><b>How to read:</b> Click any dot to see its exact name, district, beds, and distance to the nearest listed facility. "
+        << "Hover for a quick label. Candidate hub: <b>" << escape_js(cg_points[best_hub].name)
+        << " (" << escape_js(cg_points[best_hub].district) << ")</b>. Distances are straight-line estimates from AIKosh directory coordinates.</p>"
+        << "<script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script>"
+        << "<script>"
+        << "const map = L.map('map').setView([21.27, 81.86], 7);"
+        << "L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);"
+        << "const points = [\n";
 
-    double min_lat = 1e9, max_lat = -1e9, min_lon = 1e9, max_lon = -1e9;
-    for (const auto& f : cg_points) {
-        min_lat = std::min(min_lat, f.lat); max_lat = std::max(max_lat, f.lat);
-        min_lon = std::min(min_lon, f.lon); max_lon = std::max(max_lon, f.lon);
-    }
-
-    out << "<svg viewBox='0 0 800 520'>\n";
     for (size_t i = 0; i < cg_points.size(); ++i) {
-        double x = 40 + (cg_points[i].lon - min_lon) / std::max(1e-6, (max_lon - min_lon)) * 720;
-        double y = 480 - (cg_points[i].lat - min_lat) / std::max(1e-6, (max_lat - min_lat)) * 440;
-        std::string fill = (i == best_hub) ? "#d97706" : (base_dist[i] > 25.0 ? "#dc2626" : "#2563eb");
-        double r = (i == best_hub) ? 8.0 : 4.0;
-        out << "<circle cx='" << x << "' cy='" << y << "' r='" << r << "' fill='" << fill << "' opacity='0.85'>"
-            << "<title>" << escape_html(cg_points[i].name + " (" + cg_points[i].district + ")") << "</title></circle>\n";
+        double gap = std::round(base_dist[i] * 10) / 10.0;
+        out << "  {lat:" << cg_points[i].lat << ",lon:" << cg_points[i].lon
+            << ",name:\"" << escape_js(cg_points[i].name)
+            << "\",dist:\"" << escape_js(cg_points[i].district)
+            << "\",beds:" << cg_points[i].beds
+            << ",gap:" << gap
+            << ",hub:" << (i == best_hub ? "true" : "false") << "},\n";
     }
-    out << "</svg>";
 
-    out << "<p class='note'>Candidate hub highlighted in amber: <b>"
-        << escape_html(cg_points[best_hub].name) << "</b> (" << escape_html(cg_points[best_hub].district)
-        << "). Red dots = &gt;25 km to nearest listed facility. Approx straight-line distance only; verify on ground.</p>"
-        << "</body></html>\n";
+    out << "];\n"
+        << "points.forEach(p => {\n"
+        << "  const color = p.hub ? '#d97706' : (p.gap > 25 ? '#dc2626' : '#2563eb');\n"
+        << "  const radius = p.hub ? 9 : 5;\n"
+        << "  const m = L.circleMarker([p.lat, p.lon], {radius:radius, color:'#fff', weight:1, fillColor:color, fillOpacity:0.9}).addTo(map);\n"
+        << "  const popup = `<b>${p.name}</b><br/>District: ${p.dist}<br/>Beds listed: ${p.beds}<br/>Nearest facility: ${p.gap} km${p.hub ? '<br/><b>&#9733; Recommended Candidate Hub</b>' : ''}`;\n"
+        << "  m.bindPopup(popup);\n"
+        << "  m.bindTooltip(p.name + ' (' + p.dist + ')', {direction:'top'});\n"
+        << "  if (p.hub) { m.openPopup(); }\n"
+        << "});\n"
+        << "const legend = L.control({position:'bottomright'});\n"
+        << "legend.onAdd = function() {\n"
+        << "  const div = L.DomUtil.create('div', 'legend');\n"
+        << "  div.innerHTML = '<b>Legend</b><br/>'"
+        << "    + '<span class=\"dot\" style=\"background:#2563eb\"></span>&le; 25 km to nearest facility<br/>'"
+        << "    + '<span class=\"dot\" style=\"background:#dc2626\"></span>&gt; 25 km (underserved gap)<br/>'"
+        << "    + '<span class=\"dot\" style=\"background:#d97706\"></span>Candidate Hub (biggest gap drop)';\n"
+        << "  return div;\n"
+        << "};\n"
+        << "legend.addTo(map);\n"
+        << "</script></body></html>\n";
 
-    std::cout << "CG rows: " << total_cg_rows << ", mapped: " << cg_points.size()
-              << ", avg gap: " << base_avg << " km -> " << best_avg << " km\n"
-              << "Candidate hub: " << cg_points[best_hub].name << " (" << cg_points[best_hub].district << ")\n";
+    std::cout << "Updated docs/preview.html with Leaflet map, legend, and popups.\n";
     return 0;
 }
