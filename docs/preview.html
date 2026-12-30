@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chhattisgarh Health Facility Map</title><link rel='stylesheet' href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'/><style>body{font-family:Arial,sans-serif;margin:20px;background:#f7f8fa;color:#1f2937}h2{margin:0 0 14px 0}.grid{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}.card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;min-width:170px}.label{font-size:12px;color:#6b7280}.val{font-size:21px;font-weight:700;margin-top:4px}.audit{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;margin-bottom:14px;max-width:1018px;font-size:13px;line-height:1.55}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;max-width:1050px}.controls select,.controls input{padding:7px 10px;border:1px solid #d1d5db;border-radius:6px;background:#fff;font-size:13px}.controls label{font-size:13px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}#map{height:540px;width:100%;max-width:1050px;border:1px solid #e5e7eb;border-radius:8px}.legend{background:#fff;padding:10px 12px;border-radius:6px;border:1px solid #d1d5db;font-size:12px;line-height:1.8}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}.table-wrap{margin-top:16px;max-width:1050px;background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px 12px;border-bottom:1px solid #e5e7eb;text-align:left}th{background:#f3f4f6;font-weight:600;color:#111827}.note{font-size:12px;color:#4b5563;margin-top:10px;max-width:1050px}</style></head><body><h2>Chhattisgarh Geocoded Facilities &amp; Hub Gap Check</h2><div class='grid'><div class='card'><div class='label'>Mapped (Public Match)</div><div class='val'>182 (27)</div></div><div class='card'><div class='label'>Avg Nearest Gap (Before)</div><div class='val'>5.5 km</div></div><div class='card'><div class='label'>With Public Hub</div><div class='val'>5.2 km</div></div><div class='card'><div class='label'>RHS Specialists Shortfall</div><div class='val'>1599 (2023)</div></div></div><div class='audit'><b>Data-Quality Audit (AIKosh Chhattisgarh slice):</b> 445 state rows total &rarr; <b>182 mapped</b>, 226 dropped (missing/unparseable coords), 37 dropped (outside 17.5&ndash;24.5&deg;N, 80.0&ndash;84.5&deg;E box). Bed counts are 0/blank on 182 of 182 mapped rows, so capacity is not weighted.</div><div class='controls'><select id='districtFilter'><option value='ALL'>All districts</option></select><select id='thresholdFilter'><option value='15'>Flag gap &gt; 15 km</option><option value='25' selected>Flag gap &gt; 25 km</option><option value='40'>Flag gap &gt; 40 km</option></select><input id='searchInput' type='text' placeholder='Search facility name...'/><label><input id='linesToggle' type='checkbox' checked/> Catchment lines (0 improved)</label></div><div id='map'></div><div class='table-wrap'><table><thead><tr><th>District</th><th>Mapped</th><th>Public Match</th><th>Avg Nearest Gap</th><th>&gt;25 km (Base)</th></tr></thead><tbody id='districtRows'></tbody></table></div><p class='note'><b>How to read:</b> Dashed amber lines connect the selected public hub (<b>PHC Bagbahar ( Pathalgaon), Jashpur</b>) to facilities whose straight-line nearest gap drops. Caveat: Haversine distance is a proxy, not road or monsoon routing.</p><script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script><script>const map = L.map('map').setView([21.27, 81.86], 7);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);const hub = {lat:22.5564,lon:83.461,name:"PHC Bagbahar ( Pathalgaon)"};
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Chhattisgarh Health Facility Map</title><link rel='stylesheet' href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'/><style>body{font-family:Arial,sans-serif;margin:16px;background:#f7f8fa;color:#1f2937}h2{margin:0 0 14px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-bottom:14px;width:100%}.card{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;box-sizing:border-box}.label{font-size:12px;color:#6b7280}.val{font-size:21px;font-weight:700;margin-top:4px}.audit{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:12px 16px;margin-bottom:14px;width:100%;box-sizing:border-box;font-size:13px;line-height:1.55}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;width:100%;box-sizing:border-box}.controls select,.controls input,.controls button{padding:7px 10px;border:1px solid #d1d5db;border-radius:6px;background:#fff;font-size:13px}.controls button{cursor:pointer}.controls label{font-size:13px;display:inline-flex;align-items:center;gap:6px;cursor:pointer}#map{height:560px;width:100%;box-sizing:border-box;border:1px solid #e5e7eb;border-radius:8px}.legend{background:#fff;padding:10px 12px;border-radius:6px;border:1px solid #d1d5db;font-size:12px;line-height:1.8}.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}.fac-label{background:transparent;border:none}.fac-label span{background:rgba(255,255,255,0.92);border:1px solid #cbd5e1;border-radius:4px;padding:1px 5px;font-size:11px;color:#111827;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,0.08)}.table-wrap{margin-top:16px;width:100%;box-sizing:border-box;background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px 12px;border-bottom:1px solid #e5e7eb;text-align:left}th{background:#f3f4f6;font-weight:600;color:#111827}.note{font-size:12px;color:#4b5563;margin-top:10px;width:100%;box-sizing:border-box}</style></head><body><h2>Chhattisgarh Geocoded Facilities &amp; Hub Gap Check</h2><div class='grid'><div class='card'><div class='label'>Mapped (Public Match)</div><div class='val'>182 (27)</div></div><div class='card'><div class='label'>Avg Nearest Gap (Before)</div><div class='val'>5.5 km</div></div><div class='card'><div class='label'>With Public Hub</div><div class='val'>5.2 km</div></div><div class='card'><div class='label'>RHS Specialists Shortfall</div><div class='val'>1599 (2023)</div></div></div><div class='audit'><b>Data-Quality Audit (AIKosh Chhattisgarh slice):</b> 445 state rows total &rarr; <b>182 mapped</b>, 226 dropped (missing/unparseable coords), 37 dropped (outside 17.5&ndash;24.5&deg;N, 80.0&ndash;84.5&deg;E box). Bed counts are 0/blank on 182 of 182 mapped rows, so capacity is not weighted.</div><div class='controls'><select id='districtFilter'><option value='ALL'>All districts</option></select><select id='thresholdFilter'><option value='15'>Flag gap &gt; 15 km</option><option value='25' selected>Flag gap &gt; 25 km</option><option value='40'>Flag gap &gt; 40 km</option></select><input id='searchInput' type='text' placeholder='Search facility name...'/><label><input id='linesToggle' type='checkbox' checked/> Catchment lines (0 improved)</label><button id='resetViewBtn' type='button'>Reset view</button><span id='zoomReadout' style='font-size:12px;color:#4b5563'>Zoom: 7</span></div><div id='map'></div><div class='table-wrap'><table><thead><tr><th>District</th><th>Mapped</th><th>Public Match</th><th>Avg Nearest Gap</th><th>&gt;25 km (Base)</th></tr></thead><tbody id='districtRows'></tbody></table></div><p class='note'><b>How to read:</b> Dashed amber lines connect the selected public hub (<b>PHC Bagbahar ( Pathalgaon), Jashpur</b>) to facilities whose straight-line nearest gap drops. Hub label shows at zoom 7+; facility names appear at zoom 9+. Caveat: Haversine distance is a proxy, not road or monsoon routing.</p><script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script><script>const cgCenter = [21.27, 81.86];const cgZoom = 7;const cgBounds = [[17.5, 80.0], [24.5, 84.5]];const map = L.map('map',{maxBounds:cgBounds,maxBoundsViscosity:0.7,minZoom:6}).setView(cgCenter,cgZoom);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);const hub = {lat:22.5564,lon:83.461,name:"PHC Bagbahar ( Pathalgaon)"};
 const points = [
   {lat:19.0862,lon:82.0269,name:"Bansal Nursing Home",dist:"Bastar",beds:0,gap:2.4,after:2.4,improved:false,pub:false,hub:false},
   {lat:19.0741,lon:82.008,name:"M P M Hospital",dist:"Bastar",beds:0,gap:0,after:0,improved:false,pub:false,hub:false},
@@ -213,10 +213,15 @@ function renderTable() {
 }
 const layer = L.layerGroup().addTo(map);
 const lineLayer = L.layerGroup().addTo(map);
+const labelLayer = L.layerGroup().addTo(map);
 let publicOnly = false;
+function escapeHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
 function renderPoints() {
   layer.clearLayers();
   lineLayer.clearLayers();
+  labelLayer.clearLayers();
   const selDist = distSelect.value;
   const thresh = parseFloat(document.getElementById('thresholdFilter').value);
   const q = document.getElementById('searchInput').value.trim().toLowerCase();
@@ -230,18 +235,42 @@ function renderPoints() {
     const m = L.circleMarker([p.lat, p.lon], {radius:radius, color:'#fff', weight:1, fillColor:color, fillOpacity:0.9});
     const kind = p.pub ? 'Public/Govt (name match)' : 'Unclassified/Other';
     const gapLine = p.improved ? `Nearest: ${p.gap} km &rarr; ${p.after} km` : `Nearest facility: ${p.gap} km`;
-    const popup = `<b>${p.name}</b><br/>Type: ${kind}<br/>District: ${p.dist}<br/>Beds listed: ${p.beds}<br/>${gapLine}${p.hub ? '<br/><b>&#9733; Selected Public Hub</b>' : ''}`;
+    const popup = `<b>${escapeHtml(p.name)}</b><br/>Type: ${kind}<br/>District: ${escapeHtml(p.dist)}<br/>Beds listed: ${p.beds}<br/>${gapLine}${p.hub ? '<br/><b>&#9733; Selected Public Hub</b>' : ''}`;
     m.bindPopup(popup);
     m.bindTooltip(p.name + ' (' + p.dist + ')', {direction:'top'});
     if (p.hub) { m.openPopup(); }
     m.addTo(layer);
+    const lbl = L.marker([p.lat, p.lon], {
+      interactive: false,
+      icon: L.divIcon({
+        className: 'fac-label',
+        html: '<span>' + escapeHtml(p.name) + '</span>',
+        iconSize: null,
+        iconAnchor: [-6, 10]
+      })
+    });
+    lbl._minZoom = p.hub ? 7 : 9;
+    labelLayer.addLayer(lbl);
     if (showLines && p.improved) {
       L.polyline([[hub.lat, hub.lon], [p.lat, p.lon]], {color:'#d97706', weight:1.5, opacity:0.65, dashArray:'4,5'}).addTo(lineLayer);
     }
   });
   renderTable();
+  syncZoomLabels();
+}
+function syncZoomLabels() {
+  const z = map.getZoom();
+  const zEl = document.getElementById('zoomReadout');
+  if (zEl) zEl.textContent = 'Zoom: ' + z;
+  labelLayer.eachLayer(lbl => {
+    const el = lbl.getElement();
+    if (!el) return;
+    el.style.display = (z >= (lbl._minZoom || 9)) ? '' : 'none';
+  });
 }
 renderPoints();
+map.on('zoomend', syncZoomLabels);
+map.whenReady(syncZoomLabels);
 const legend = L.control({position:'bottomright'});
 legend.onAdd = function() {
   const div = L.DomUtil.create('div', 'legend');
@@ -255,4 +284,5 @@ distSelect.addEventListener('change', renderPoints);
 document.getElementById('thresholdFilter').addEventListener('change', renderPoints);
 document.getElementById('searchInput').addEventListener('input', renderPoints);
 document.getElementById('linesToggle').addEventListener('change', renderPoints);
+document.getElementById('resetViewBtn').addEventListener('click', () => { map.setView(cgCenter, cgZoom); });
 </script></body></html>
